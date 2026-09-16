@@ -1,6 +1,7 @@
 import express from 'express';
 import authHandler from '../../shared/middlewares/auth/authHandler';
 import { TransactionLogsController } from './transaction.controller';
+import { statementRoute } from './statement/statement.routes';
 import {
   validateRequest,
   uploadLogsSchema,
@@ -13,6 +14,10 @@ import {
 const transactionLogsRoute = express.Router();
 
 const transactionLogsController = new TransactionLogsController();
+
+// Bank Statement PDF Import (Task 2: intake & validation). Additive; the existing
+// Excel/JSON upload routes below are unchanged.
+transactionLogsRoute.use('/statement', statementRoute);
 
 /**
  * @openapi
