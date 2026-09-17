@@ -64,12 +64,12 @@ Dependency-ordered, implementation-ready tasks. No task changes the existing Exc
   - Note: DCB prints its closing balance as a summary-column value (not after a "Closing Balance :" label), so the generic label extractor omits it; reconciliation still works via per-row `runningBalance`. A bank-specific closing-balance rule can be added later without changing the contract.
   - _Requirements: 10.1–10.5, 11.1–11.5_
 
-- [ ] 8. Transaction validator (hard-fail vs warning; conditional reconciliation; dedup marking; preview cap)
-  - Field validity; boundary integrity; `reconciliationAvailable` true/false; conditional reconciliation (systemic break = hard fail, minor within-tolerance = warning); contamination detection; dedup marking via a shared `hashMap` util extracted from `TransactionLogsService`; enforce preview size cap → `validation_failed`; classify `ok|warnings|failed`; distinguish `parse_failed` (parser) vs `validation_failed` (here).
-  - Files: `validator/validateTransactions.ts`, `validator/reconciliation.ts`, shared `hashMap` util.
-  - Dependencies: 7.
-  - Acceptance: Requirement 12 in full incl. 12.6 conditional logic, 12.9 (failed → no preview), and the 2.6 size cap.
-  - Tests: hard-fail; warnings; reconciliation available vs unavailable; contamination; dedup; over-cap → `validation_failed`.
+- [x] 8. Transaction validator (hard-fail vs warning; conditional reconciliation; dedup marking; preview cap)
+  - Shared dedup hash extracted verbatim to `transactions/utils/hashMap.ts` (`createTransactionHash`); `TransactionLogsService` refactored to delegate (behavior unchanged — 30 service tests still pass). `normalizer/toPayload.ts` maps Canonical → `ITransactionPayload` so PDF rows hash/persist identically to Excel rows (reused by task 10 confirm).
+  - `validator/reconciliation.ts`: conditional reconciliation — per-row `previous ± amount ≈ current` and opening+Σcredits−Σdebits ≈ closing; `reconciliationAvailable` false when no running balances AND no open/close (never fails for lack of balances); isolated within-tolerance discrepancy = warning, systemic/large break or totals mismatch = hard fail.
+  - `validator/validateTransactions.ts`: classify `ok|warnings|failed`; hard-fail (no preview, Req 12.9) on zero transactions, normalization `invalidRows`, over the preview size cap (Req 2.6), or a hard reconciliation break; warnings on contamination/isolated-recon; header/footer contamination detection; dedup marking via an INJECTED `ExistingHashLookup` (keeps the module pure; service wires the DB query) using the shared hash.
+  - Files: `transactions/utils/hashMap.ts`, `statement/normalizer/toPayload.ts`, `validator/reconciliation.ts`, `validator/validateTransactions.ts`, tests `__tests__/hashMap.spec.ts` + `statement/__tests__/validator.spec.ts`.
+  - Acceptance met: Requirement 12 incl. 12.6 conditional logic and 12.9 (failed → no preview) and the 2.6 size cap; `parse_failed` (parser) stays distinct from `validation_failed` (here). 19 new tests (5 hash + 14 validator); whole transactions module 189/189 green.
   - _Requirements: 2.6, 10.1–10.3, 12.1–12.10_
 
 - [ ] 9. Parse + confirm endpoints (stateless) + DCB golden test + hardening

@@ -11,38 +11,16 @@ import { common } from '../../utils/common';
 import { pagination } from '../../utils/pagination';
 import { FilterQuery, PipelineStage, Types } from 'mongoose';
 import { v4 as uuidv4 } from 'uuid';
+import { createTransactionHash } from './utils/hashMap';
 class TransactionLogsService {
   private userId: Types.ObjectId;
   constructor(userId: Types.ObjectId) {
     this.userId = userId;
   }
 
-  private createHashMap = (log: ITransactionPayload) => {
-    // remove all special characters and make it lowercase
-    const date = log.date
-      .trim()
-      .replace(/[^a-z0-9]/gi, '')
-      .toLowerCase();
-    const narration = log.narration
-      .trim()
-      .replace(/[^a-z0-9]/gi, '')
-      .toLowerCase();
-    const withdrawlAmount = log.withdrawlAmount
-      ?.toString()
-      .trim()
-      .replace(/[^a-z0-9]/gi, '')
-      .toLowerCase();
-    const depositAmount = log.depositAmount
-      ?.toString()
-      .trim()
-      .replace(/[^a-z0-9]/gi, '')
-      .toLowerCase();
-    const refNumber = log.refNumber
-      ?.trim()
-      .replace(/[^a-z0-9]/gi, '')
-      .toLowerCase();
-    return `${date}-${narration}-${refNumber}-${depositAmount}-${withdrawlAmount}`;
-  };
+  // Delegates to the shared, pure hash util so the Excel/JSON and PDF import
+  // paths produce identical dedup hashes (Task 8). Behavior is unchanged.
+  private createHashMap = (log: ITransactionPayload): string => createTransactionHash(log);
 
   private upsertLabels = async (transactions: ITransactionLogs[], userId: Types.ObjectId) => {
     const labelSet = new Set<string>();
