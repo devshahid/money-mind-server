@@ -122,3 +122,4 @@ dist
 **/upload
 
 .env
+local-fixtures/
