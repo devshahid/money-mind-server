@@ -147,3 +147,95 @@ export function makeEncryptedPdf(): Buffer {
   add(`trailer<</Root 1 0 R/Encrypt 6 0 R/ID[<${hex(fileId)}><${hex(fileId)}>]>>\n%%EOF`);
   return Buffer.concat(parts);
 }
+
+// --- Fixtures added for Task 3 (generic extraction) ---
+
+/** A positioned text run for the multi-line fixture. */
+export interface TextRun {
+  /** Text content. */
+  text: string;
+  /** X (left) in PDF units. */
+  x: number;
+  /** Y (baseline) in PDF units. */
+  y: number;
+  /** Font size (points). */
+  size?: number;
+}
+
+/**
+ * A single-page PDF with explicitly positioned text runs, so line-grouping and
+ * left-to-right ordering can be asserted deterministically. Each run becomes its
+ * own text item; runs sharing (approximately) the same Y should group into one
+ * ExtractedLine.
+ */
+export function makePositionedPdf(runs: TextRun[], mediaBox = [0, 0, 400, 800]): Buffer {
+  const body = runs
+    .map((r) => `BT /F1 ${r.size ?? 12} Tf ${r.x} ${r.y} Td (${escapePdfText(r.text)}) Tj ET`)
+    .join('\n');
+  const content = Buffer.from(body, 'latin1');
+  const parts: Buffer[] = [];
+  const add = (s: string | Buffer): void => {
+    parts.push(Buffer.isBuffer(s) ? s : Buffer.from(s, 'latin1'));
+  };
+  add('%PDF-1.4\n');
+  add('1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n');
+  add('2 0 obj<</Type/Pages/Kids[3 0 R]/Count 1>>endobj\n');
+  add(
+    `3 0 obj<</Type/Page/Parent 2 0 R/MediaBox[${mediaBox.join(
+      ' '
+    )}]/Contents 4 0 R/Resources<</Font<</F1 5 0 R>>>>>>endobj\n`
+  );
+  add(`4 0 obj<</Length ${content.length}>>stream\n`);
+  add(content);
+  add('\nendstream endobj\n');
+  add('5 0 obj<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>endobj\n');
+  add('trailer<</Root 1 0 R>>\n%%EOF');
+  return Buffer.concat(parts);
+}
+
+/** Escape parentheses/backslashes for a PDF literal string. */
+function escapePdfText(s: string): string {
+  return s.replace(/\\/g, '\\\\').replace(/\(/g, '\\(').replace(/\)/g, '\\)');
+}
+
+/**
+ * A multi-page PDF where page N contains the text `Page N line`. Used to assert
+ * page-count and page-boundary preservation.
+ */
+export function makeMultiPagePdf(pageCount: number): Buffer {
+  const parts: Buffer[] = [];
+  const add = (s: string | Buffer): void => {
+    parts.push(Buffer.isBuffer(s) ? s : Buffer.from(s, 'latin1'));
+  };
+  add('%PDF-1.4\n');
+  add('1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n');
+
+  // Object numbering: catalog=1, pages=2, then per page: page obj + content obj,
+  // and a single shared font object at the end.
+  const pageObjNums: number[] = [];
+  let objNum = 3;
+  const pageChunks: Buffer[] = [];
+  for (let i = 0; i < pageCount; i++) {
+    const pageObj = objNum++;
+    const contentObj = objNum++;
+    pageObjNums.push(pageObj);
+    const stream = `BT /F1 14 Tf 40 700 Td (Page ${i + 1} line) Tj ET`;
+    pageChunks.push(
+      Buffer.from(
+        `${pageObj} 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 300 800]/Contents ${contentObj} 0 R/Resources<</Font<</F1 ${'FONT'} 0 R>>>>>>endobj\n` +
+          `${contentObj} 0 obj<</Length ${stream.length}>>stream\n${stream}\nendstream endobj\n`,
+        'latin1'
+      )
+    );
+  }
+  const fontObj = objNum++;
+  // Patch the placeholder font ref.
+  const kids = pageObjNums.map((n) => `${n} 0 R`).join(' ');
+  add(`2 0 obj<</Type/Pages/Kids[${kids}]/Count ${pageCount}>>endobj\n`);
+  for (const chunk of pageChunks) {
+    add(chunk.toString('latin1').replace(/\/F1 FONT 0 R/g, `/F1 ${fontObj} 0 R`));
+  }
+  add(`${fontObj} 0 obj<</Type/Font/Subtype/Type1/BaseFont/Helvetica>>endobj\n`);
+  add('trailer<</Root 1 0 R>>\n%%EOF');
+  return Buffer.concat(parts);
+}
