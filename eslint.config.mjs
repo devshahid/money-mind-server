@@ -16,7 +16,9 @@ export default [
     ignores: ['node_modules/', 'dist/'],
   },
   {
-    files: ['**/*.test.ts', '**/*.spec.ts', '**/*.intg.spec.ts'],
+    // Test files and shared test helpers under __tests__ (e.g. golden harness)
+    // use Jest globals (describe/it/expect).
+    files: ['**/*.test.ts', '**/*.spec.ts', '**/*.intg.spec.ts', '**/__tests__/**/*.ts'],
     languageOptions: {
       globals: globals.jest,
     },
