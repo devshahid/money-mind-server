@@ -56,12 +56,12 @@ Dependency-ordered, implementation-ready tasks. No task changes the existing Exc
   - Golden test (financial integrity): 83 txns, per-row date/direction/amount/balance/page, Σdebits/Σcredits, and reconciliation identity `0 + credits − debits = 4,964.33`. Expected values were cross-checked INDEPENDENTLY of the parser via balance deltas (0/83 direction mismatches). Fixture sanitized: names→GENERIC, refs/account tails masked; no real identifiers committed. 6 tests pass.
   - _Requirements: 9.2, 9.4, 11.1, 19.2, 19.6_
 
-- [ ] 7. Transaction normalizer (Raw → Canonical) + StatementMetadata assembly
-  - `normalizer/toCanonical.ts`: raw rows → CanonicalTransaction (mandatory always; optional when present; mode inference); assemble StatementMetadata (masked account, IFSC, period, opening/closing when available).
-  - Files: `normalizer/toCanonical.ts`, `normalizer/statementMetadata.ts`.
-  - Dependencies: 6.
-  - Acceptance: no statement-level/extraction fields on CanonicalTransaction; account masked.
-  - Tests: direction/amount derivation; metadata separation; masking.
+- [x] 7. Transaction normalizer (Raw → Canonical) + StatementMetadata assembly
+  - `normalizer/toCanonical.ts`: `normalizeRows()` → `{ transactions, invalidRows }`. Mandatory date (reuses `common.parseFlexibleDate`, which already handles `DD-MM-YYYY`), narration, amount, direction; rows failing a mandatory field (missing/invalid date, both-debit-and-credit, missing/non-positive amount, empty narration) are reported as `invalidRows` — never coerced (feeds the validator's hard-fail in task 8). Optional fields populated only when present; best-effort `inferTransactionMode` (bank-agnostic keyword match: UPI/IMPS/NEFT/RTGS/POS/ATM/INTEREST/CHARGE/REVERSAL/CASH), `isCash` for ATM/CASH; no guessing beyond an explicit keyword.
+  - `normalizer/statementMetadata.ts`: `assembleStatementMetadata()` extracts IFSC / account / statement period / opening / closing via generic label patterns; account number ALWAYS masked (last 4), full number never retained; optional fields omitted when absent.
+  - Files: `normalizer/toCanonical.ts`, `normalizer/statementMetadata.ts`, `statement/__tests__/normalizer.spec.ts`.
+  - Acceptance met: no statement-level/extraction fields on CanonicalTransaction; account masked. 24 tests pass, incl. end-to-end over the sanitized DCB fixture (all 83 rows normalize, reconciliation preserved).
+  - Note: DCB prints its closing balance as a summary-column value (not after a "Closing Balance :" label), so the generic label extractor omits it; reconciliation still works via per-row `runningBalance`. A bank-specific closing-balance rule can be added later without changing the contract.
   - _Requirements: 10.1–10.5, 11.1–11.5_
 
 - [ ] 8. Transaction validator (hard-fail vs warning; conditional reconciliation; dedup marking; preview cap)
