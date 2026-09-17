@@ -123,3 +123,8 @@ dist
 
 .env
 local-fixtures/
+
+# PDF-extraction feasibility spike — local-only throwaway (outside src/, never
+# bundled). Kept as a working reference while building bank parsers; not part of
+# the app or git history.
+spike/
