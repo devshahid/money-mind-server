@@ -11,5 +11,4 @@ export * from './statement-metadata';
 export * from './extracted-document';
 export * from './validation-report';
 export * from './preview-transaction';
-export * from './statement-import-session';
 export * from './preview-result';

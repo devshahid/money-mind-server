@@ -5,8 +5,17 @@
  * These MUST match the design's Status/HTTP/errorCode table and the frontend spec
  * (money-mind-client/.kiro/specs/bank-statement-pdf-import).
  *
+ * ARCHITECTURE: stateless preview. Parse returns the preview in the response body
+ * and stores nothing; confirm re-sends the reviewed rows, which are persisted via
+ * the existing TransactionLogsService. There is NO server-side import session,
+ * import token, or `previewed → confirming → confirmed` state machine in this
+ * release (that is a documented future/conditional enhancement — Requirement 16).
+ * The session-only error codes are intentionally NOT part of the error set below.
+ *
  * Types only — no runtime logic, no endpoints, no persistence here.
  */
+
+import type { CanonicalTransaction } from './canonical-transaction';
 
 /**
  * The single machine-readable outcome of the parse operation.
@@ -40,20 +49,24 @@ export type StatementErrorCode =
   | 'EXTRACTION_FAILED'
   | 'PARSE_FAILED'
   | 'VALIDATION_FAILED'
-  | 'IMPORT_IN_PROGRESS'
-  | 'IMPORT_SESSION_EXPIRED'
-  | 'IMPORT_SESSION_NOT_FOUND'
   | 'UNAUTHORIZED'
   | 'INTERNAL_ERROR';
 
 /**
- * Per-row decision at confirmation, keyed by Preview_Transaction.rowId.
- * Omitted rows default per Requirement 15A (import unique / skip duplicate).
+ * Confirm request payload (stateless).
+ *
+ * The client re-sends exactly the rows the user chose to import (deselected rows
+ * are simply omitted — Requirement 13A). The backend maps each CanonicalTransaction
+ * onto the existing ITransactionPayload and persists via TransactionLogsService;
+ * per-user Hash_Dedup makes retries/double-submits safe. `bankName` is the display
+ * name derived from the parse response's StatementMetadata.
  */
-export type RowDecision = 'skip' | 'import';
-
-/** The `rowDecisions` map on the confirm request. */
-export type RowDecisions = Record<string, RowDecision>;
+export interface StatementConfirmRequest {
+  /** Bank display name (from StatementMetadata) passed to the existing pipeline. */
+  bankName: string;
+  /** The transactions the user chose to import. */
+  transactions: CanonicalTransaction[];
+}
 
 /**
  * Response of the confirm operation. Mirrors the existing upload-endpoint

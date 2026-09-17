@@ -1,9 +1,11 @@
 /**
  * Bank Statement PDF Import — parse outcome / Preview_Result (Task 1).
  *
- * The discriminated shape returned by the parse operation (Requirement 15.1).
+ * The discriminated shape returned by the parse operation (Requirement 13.1).
  * Exactly one `status` per response. Only `preview_ready` carries the preview
- * payload and an Import_Token; all other outcomes carry an `errorCode`.
+ * payload; all other outcomes carry an `errorCode`. The release is STATELESS:
+ * the preview is returned in the response body and no Import_Token is issued
+ * (there is no server-side session).
  *
  * Types only — no runtime logic, no HTTP handling here.
  */
@@ -12,7 +14,6 @@ import type { BankId } from '../../banks/types';
 import type { StatementMetadata } from './statement-metadata';
 import type { PreviewTransaction } from './preview-transaction';
 import type { ValidationReport } from './validation-report';
-import type { ImportToken } from './statement-import-session';
 
 /**
  * Frozen 1:1 mapping from each non-success parse `status` to its ONLY valid
@@ -22,9 +23,8 @@ import type { ImportToken } from './statement-import-session';
  * `StatementParseError` is derived from it so invalid combinations
  * (e.g. `password_required` + `INVALID_PASSWORD`) are rejected at compile time.
  *
- * Note: the session-only codes (IMPORT_IN_PROGRESS, IMPORT_SESSION_EXPIRED,
- * IMPORT_SESSION_NOT_FOUND, UNAUTHORIZED, INTERNAL_ERROR) belong to the confirm
- * path, not the parse outcome, so they are intentionally NOT part of this map.
+ * Note: `UNAUTHORIZED` and `INTERNAL_ERROR` are transport/auth-level codes, not
+ * parse outcomes, so they are intentionally NOT part of this map.
  */
 export interface ParseStatusErrorCodeMap {
   password_required: 'PASSWORD_REQUIRED';
@@ -66,11 +66,16 @@ export type StatementParseError = {
   };
 }[StatementParseErrorStatus];
 
-/** Successful parse: a preview ready for user review + confirmation. */
+/**
+ * Successful parse: a preview ready for user review + confirmation.
+ *
+ * Stateless — the full preview travels in this response body; there is no
+ * import token. The client holds these rows and re-sends the selected ones to
+ * the confirm endpoint (StatementConfirmRequest).
+ */
 export interface StatementPreviewReady {
   status: 'preview_ready';
   bankId: BankId;
-  importToken: ImportToken;
   statementMetadata: StatementMetadata;
   previewTransactions: PreviewTransaction[];
   validationReport: ValidationReport;

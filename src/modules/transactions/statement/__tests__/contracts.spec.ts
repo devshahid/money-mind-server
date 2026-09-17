@@ -13,13 +13,12 @@ import type {
   CanonicalTransaction,
   PreviewTransaction,
   StatementMetadata,
-  StatementImportSession,
+  StatementConfirmRequest,
   ValidationReport,
   StatementParseResult,
   StatementParseError,
   StatementParseStatus,
   StatementErrorCode,
-  RowDecisions,
   ExtractedDocument,
 } from '../types';
 import type { BankParser, BankId, RawTransactionRow } from '../../banks/types';
@@ -44,7 +43,7 @@ describe('Bank Statement PDF Import — Task 1 shared contracts', () => {
       expect(new Set(statuses).size).toBe(11);
     });
 
-    it('exposes exactly the 15 error codes from the design table', () => {
+    it('exposes exactly the 12 error codes from the design table (no session codes)', () => {
       const codes: StatementErrorCode[] = [
         'PASSWORD_REQUIRED',
         'INVALID_PASSWORD',
@@ -56,13 +55,10 @@ describe('Bank Statement PDF Import — Task 1 shared contracts', () => {
         'EXTRACTION_FAILED',
         'PARSE_FAILED',
         'VALIDATION_FAILED',
-        'IMPORT_IN_PROGRESS',
-        'IMPORT_SESSION_EXPIRED',
-        'IMPORT_SESSION_NOT_FOUND',
         'UNAUTHORIZED',
         'INTERNAL_ERROR',
       ];
-      expect(new Set(codes).size).toBe(15);
+      expect(new Set(codes).size).toBe(12);
     });
   });
 
@@ -109,22 +105,35 @@ describe('Bank Statement PDF Import — Task 1 shared contracts', () => {
     });
   });
 
-  describe('rowDecisions map keys by rowId', () => {
-    it('accepts skip/import decisions keyed by rowId', () => {
-      const decisions: RowDecisions = { r1: 'import', r2: 'skip' };
-      expect(decisions.r1).toBe('import');
-      expect(decisions.r2).toBe('skip');
+  describe('confirm request re-sends chosen rows (stateless)', () => {
+    it('carries a bankName and the selected canonical transactions', () => {
+      const confirm: StatementConfirmRequest = {
+        bankName: 'DCB Bank',
+        transactions: [
+          {
+            transactionDate: new Date('2026-01-17T00:00:00.000Z'),
+            narration: 'UPI/RAMLAL',
+            amount: 358,
+            direction: 'debit',
+          },
+        ],
+      };
+      expect(confirm.bankName).toBe('DCB Bank');
+      expect(confirm.transactions).toHaveLength(1);
+      // Stateless: the confirm payload carries the rows themselves, not a token.
+      expect(confirm).not.toHaveProperty('importToken');
+      expect(confirm).not.toHaveProperty('rowDecisions');
     });
   });
 
-  describe('statement metadata + session shapes hold statement-level data', () => {
+  describe('statement metadata holds statement-level data', () => {
     const metadata: StatementMetadata = {
-      bankId: 'kotak',
+      bankId: 'dcb',
       accountNumberMasked: '****7462',
-      ifsc: 'KKBK0000132',
+      ifsc: 'DCBL0000132',
       sourceType: 'pdf',
       file: { pageCount: 11, sizeBytes: 200934 },
-      parserVersion: 'kotak@1',
+      parserVersion: 'dcb@1',
     };
 
     it('keeps account numbers masked and never carries a full number field', () => {
@@ -132,28 +141,15 @@ describe('Bank Statement PDF Import — Task 1 shared contracts', () => {
       expect(metadata).not.toHaveProperty('accountNumber');
     });
 
-    it('assembles a session that never carries pdf/password fields', () => {
+    it('builds a validation report with per-row flags', () => {
       const report: ValidationReport = {
         classification: 'ok',
         reconciliationAvailable: true,
         reasons: [],
         perRow: { r1: { validationStatus: 'ok', flags: [] } },
       };
-      const session: StatementImportSession = {
-        id: 'sess-1',
-        userId: 'user-1',
-        status: 'previewed',
-        bankId: 'kotak',
-        statementMetadata: metadata,
-        previewTransactions: [],
-        validationReport: report,
-        createdAt: new Date(),
-        expiresAt: new Date(Date.now() + 60_000),
-      };
-      expect(session.status).toBe('previewed');
-      expect(session).not.toHaveProperty('password');
-      expect(session).not.toHaveProperty('pdf');
-      expect(session).not.toHaveProperty('decryptedPdf');
+      expect(report.classification).toBe('ok');
+      expect(report.perRow.r1.validationStatus).toBe('ok');
     });
   });
 
@@ -195,13 +191,12 @@ describe('Bank Statement PDF Import — Task 1 shared contracts', () => {
     it('models a preview_ready result and a validation_failed result', () => {
       const ok: StatementParseResult = {
         status: 'preview_ready',
-        bankId: 'kotak',
-        importToken: 'sess-1',
+        bankId: 'dcb',
         statementMetadata: {
-          bankId: 'kotak',
+          bankId: 'dcb',
           sourceType: 'pdf',
           file: { pageCount: 1, sizeBytes: 10 },
-          parserVersion: 'kotak@1',
+          parserVersion: 'dcb@1',
         },
         previewTransactions: [],
         validationReport: {
@@ -218,9 +213,11 @@ describe('Bank Statement PDF Import — Task 1 shared contracts', () => {
       };
       expect(ok.status).toBe('preview_ready');
       expect(failed.status).toBe('validation_failed');
-      // Narrow via the discriminant to reach the error-branch fields.
+      // Narrow via the discriminant to reach the preview-branch fields.
       if (ok.status === 'preview_ready') {
-        expect(ok.importToken).toBe('sess-1');
+        expect(ok.previewTransactions).toEqual([]);
+        // Stateless: no import token on the successful parse result.
+        expect(ok).not.toHaveProperty('importToken');
       }
       expect(failed).toHaveProperty('errorCode', 'VALIDATION_FAILED');
     });
