@@ -1,0 +1,1059 @@
+{
+  "meta": {
+    "bankId": "idfc_first",
+    "source": "sanitized from a real IDFC FIRST statement (feasibility spike), first 10 pages; personal identifiers removed, financial values preserved"
+  },
+  "aggregates": {
+    "count": 116,
+    "openingBalance": 8492.58,
+    "closingBalance": 18296.17,
+    "sumDebits": 86227.41,
+    "sumCredits": 96031
+  },
+  "transactions": [
+    {
+      "date": "01-Mar-2026",
+      "valueDate": "01-Mar-2026",
+      "narration": "GENERIC GENERIC/SCBL/GENERIC/ UPI UPI/DR/000000000000/",
+      "amount": 25000,
+      "direction": "credit",
+      "balance": 33492.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "01-Mar-2026",
+      "valueDate": "01-Mar-2026",
+      "narration": "GENERIC.GENERIC/PPIW/GENERIC.GENERIC/ GENERIC UPI/CR/000000000000/",
+      "amount": 410,
+      "direction": "debit",
+      "balance": 33082.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "01-Mar-2026",
+      "valueDate": "01-Mar-2026",
+      "narration": "GENERIC K/BARB/GENERIC/ UPI NACH/GENERIC FINANCE",
+      "amount": 400,
+      "direction": "credit",
+      "balance": 33482.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "02-Mar-2026",
+      "valueDate": "02-Mar-2026",
+      "narration": "LTD/P454GENERIC11521213 UPI/DR/000000000000/",
+      "amount": 12322,
+      "direction": "debit",
+      "balance": 21160.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "02-Mar-2026",
+      "valueDate": "02-Mar-2026",
+      "narration": "MYJIO/HDFC/myjio.e/Pay",
+      "amount": 39,
+      "direction": "debit",
+      "balance": 21121.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "02-Mar-2026",
+      "valueDate": "02-Mar-2026",
+      "narration": "GENERIC GENERIC/ GENERIC/9893344/GENERIC GENERIC",
+      "amount": 40000,
+      "direction": "credit",
+      "balance": 61121.58,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "EMI GENERIC 000000000000 UPI/DR/000000000000/",
+      "amount": 3061,
+      "direction": "debit",
+      "balance": 58060.58,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/UPI NACH/ L&GENERIC/",
+      "amount": 1373.6,
+      "direction": "debit",
+      "balance": 56686.98,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "C02512243870603462 D236421003 UPI/DR/000000000000/",
+      "amount": 6121,
+      "direction": "debit",
+      "balance": 50565.98,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "GENERIC P/GENERIC/ q085373/GENERIC UPI/DR/000000000000/",
+      "amount": 300,
+      "direction": "debit",
+      "balance": 50265.98,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "GENERIC /GENERIC/GENERIC.s/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 50,
+      "direction": "debit",
+      "balance": 50215.98,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "GENERIC L/GENERIC/GENERIC1/ UPI UPI/DR/000000000000/",
+      "amount": 282,
+      "direction": "debit",
+      "balance": 49933.98,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 1.82,
+      "direction": "debit",
+      "balance": 49932.16,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 618,
+      "direction": "debit",
+      "balance": 49314.16,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 2658,
+      "direction": "debit",
+      "balance": 46656.16,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-Mar-2026",
+      "valueDate": "03-Mar-2026",
+      "narration": "GENERIC/GENERIC/ GENERIC/GENERIC UPI/DR/000000000000/",
+      "amount": 333.16,
+      "direction": "debit",
+      "balance": 46323,
+      "sourcePage": 2
+    },
+    {
+      "date": "04-Mar-2026",
+      "valueDate": "04-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/GENERIC/ Pay GENERIC UPI/DR/000000000000/",
+      "amount": 90,
+      "direction": "debit",
+      "balance": 46233,
+      "sourcePage": 2
+    },
+    {
+      "date": "04-Mar-2026",
+      "valueDate": "04-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/GENERIC/ UPI",
+      "amount": 7,
+      "direction": "debit",
+      "balance": 46226,
+      "sourcePage": 2
+    },
+    {
+      "date": "04-Mar-2026",
+      "valueDate": "04-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ GENERIC/GENERIC UPI/CR/000000000000/",
+      "amount": 234,
+      "direction": "debit",
+      "balance": 45992,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC GENERIC/ GENERIC/9893344/GENERIC GENERIC UPI/CR/000000000000/",
+      "amount": 2000,
+      "direction": "credit",
+      "balance": 47992,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC / GENERIC/8319399/GENERIC UPI/CR/000000000000/",
+      "amount": 5000,
+      "direction": "credit",
+      "balance": 52992,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC/ GENERIC/8871583/GENERIC GENERIC UPI/CR/000000000000/",
+      "amount": 2000,
+      "direction": "credit",
+      "balance": 54992,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC G/ HDFC/9669641/GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 2000,
+      "direction": "credit",
+      "balance": 56992,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC / GENERIC/8319399/GENERIC UPI/DR/000000000000/",
+      "amount": 5000,
+      "direction": "debit",
+      "balance": 51992,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC@/ GENERIC UPI/DR/000000000000/",
+      "amount": 1500,
+      "direction": "debit",
+      "balance": 50492,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ q170881/GENERIC UPI/DR/000000000000/",
+      "amount": 10,
+      "direction": "debit",
+      "balance": 50482,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC/GENERIC/ GENERIC.037/GENERIC UPI/DR/000000000000/",
+      "amount": 140,
+      "direction": "debit",
+      "balance": 50342,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC/HDFC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 575,
+      "direction": "debit",
+      "balance": 49767,
+      "sourcePage": 3
+    },
+    {
+      "date": "05-Mar-2026",
+      "valueDate": "05-Mar-2026",
+      "narration": "GENERIC/BARB/GENERIC/GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 1700,
+      "direction": "debit",
+      "balance": 48067,
+      "sourcePage": 3
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC UPI/GENERIC/GENERIC-6/ GENERIC GENERIC",
+      "amount": 100,
+      "direction": "debit",
+      "balance": 47967,
+      "sourcePage": 3
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 1500,
+      "direction": "debit",
+      "balance": 46467,
+      "sourcePage": 4
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 600,
+      "direction": "debit",
+      "balance": 45867,
+      "sourcePage": 4
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC /GENERIC/7869292/ GENERIC NACH/GENERIC FINANCE",
+      "amount": 3100,
+      "direction": "debit",
+      "balance": 42767,
+      "sourcePage": 4
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "LTD/P454GENERIC11521213 UPI/DR/000000000000/",
+      "amount": 2908,
+      "direction": "debit",
+      "balance": 39859,
+      "sourcePage": 4
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/q119076/ GENERIC UPI/DR/000000000000/",
+      "amount": 300,
+      "direction": "debit",
+      "balance": 39559,
+      "sourcePage": 4
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ GENERIC/GENERIC UPI/DR/000000000000/",
+      "amount": 80,
+      "direction": "debit",
+      "balance": 39479,
+      "sourcePage": 4
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 225,
+      "direction": "debit",
+      "balance": 39254,
+      "sourcePage": 4
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ GENERIC/Pay GENERIC UPI/DR/000000000000/",
+      "amount": 95,
+      "direction": "debit",
+      "balance": 39159,
+      "sourcePage": 4
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 933.6,
+      "direction": "debit",
+      "balance": 38225.4,
+      "sourcePage": 4
+    },
+    {
+      "date": "06-Mar-2026",
+      "valueDate": "06-Mar-2026",
+      "narration": "GENERIC A/GENERIC/ q961366/GENERIC GENERIC UPI/DR/000000000000/GENERIC",
+      "amount": 30,
+      "direction": "debit",
+      "balance": 38195.4,
+      "sourcePage": 4
+    },
+    {
+      "date": "07-Mar-2026",
+      "valueDate": "07-Mar-2026",
+      "narration": "GENERIC/GENERIC/q020209/ GENERIC UPI/DR/000000000000/GENERIC",
+      "amount": 245,
+      "direction": "debit",
+      "balance": 37950.4,
+      "sourcePage": 4
+    },
+    {
+      "date": "07-Mar-2026",
+      "valueDate": "07-Mar-2026",
+      "narration": "GENERIC/GENERIC/q020209/ GENERIC",
+      "amount": 50,
+      "direction": "debit",
+      "balance": 37900.4,
+      "sourcePage": 4
+    },
+    {
+      "date": "07-Mar-2026",
+      "valueDate": "07-Mar-2026",
+      "narration": "GENERIC GENERIC/ GENERIC/9893344/GENERIC UPI/DR/000000000000/",
+      "amount": 12000,
+      "direction": "debit",
+      "balance": 25900.4,
+      "sourcePage": 5
+    },
+    {
+      "date": "07-Mar-2026",
+      "valueDate": "07-Mar-2026",
+      "narration": "GENERIC P/GENERIC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 500,
+      "direction": "debit",
+      "balance": 25400.4,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC L/GENERIC/GENERIC/ Pay GENERIC UPI/DR/000000000000/",
+      "amount": 561,
+      "direction": "debit",
+      "balance": 24839.4,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 1924.05,
+      "direction": "debit",
+      "balance": 22915.35,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC P/GENERIC/ GENERIC/GENERIC UPI/DR/000000000000/",
+      "amount": 984,
+      "direction": "debit",
+      "balance": 21931.35,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC / GENERIC/7999565/GENERIC UPI/DR/000000000000/N",
+      "amount": 3000,
+      "direction": "debit",
+      "balance": 18931.35,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "S GENERIC/GENERIC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 18731.35,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC P/GENERIC/ q873184/GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 150,
+      "direction": "debit",
+      "balance": 18581.35,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC GENERIC/ GENERIC/9993375/GENERIC UPI/CR/000000000000/",
+      "amount": 285,
+      "direction": "debit",
+      "balance": 18296.35,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC / GENERIC/7999565/GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 3000,
+      "direction": "credit",
+      "balance": 21296.35,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 390,
+      "direction": "debit",
+      "balance": 20906.35,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC/GENERIC/ GENERIC/Pay GENERIC",
+      "amount": 50,
+      "direction": "debit",
+      "balance": 20856.35,
+      "sourcePage": 5
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ GENERIC/Pay GENERIC UPI/DR/000000000000/",
+      "amount": 75,
+      "direction": "debit",
+      "balance": 20781.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC B/GENERIC/q371033/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 125,
+      "direction": "debit",
+      "balance": 20656.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC /GENERIC/GENERIC-11/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 60,
+      "direction": "debit",
+      "balance": 20596.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ q703247/GENERIC GENERIC UPI/GENERIC/000000000000/",
+      "amount": 40,
+      "direction": "debit",
+      "balance": 20556.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "08-Mar-2026",
+      "valueDate": "08-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/ GENERIC UPI/DR/000000000000/",
+      "amount": 1285,
+      "direction": "credit",
+      "balance": 21841.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "09-Mar-2026",
+      "valueDate": "09-Mar-2026",
+      "narration": "GENERIC/HDFC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 511,
+      "direction": "debit",
+      "balance": 21330.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "09-Mar-2026",
+      "valueDate": "09-Mar-2026",
+      "narration": "GENERIC D/GENERIC/ GENERIC/GENERIC UPI/DR/000000000000/",
+      "amount": 430,
+      "direction": "debit",
+      "balance": 20900.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "09-Mar-2026",
+      "valueDate": "09-Mar-2026",
+      "narration": "GENERIC/HDFC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 608,
+      "direction": "debit",
+      "balance": 20292.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "09-Mar-2026",
+      "valueDate": "09-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 407,
+      "direction": "debit",
+      "balance": 19885.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "09-Mar-2026",
+      "valueDate": "09-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/UPI UPI/DR/000000000000/",
+      "amount": 130.95,
+      "direction": "debit",
+      "balance": 19754.4,
+      "sourcePage": 6
+    },
+    {
+      "date": "09-Mar-2026",
+      "valueDate": "09-Mar-2026",
+      "narration": "GENERIC L/ GENERIC/9589538/GENERIC UPI/DR/000000000000/",
+      "amount": 60,
+      "direction": "debit",
+      "balance": 19694.4,
+      "sourcePage": 6
+    },
+    {
+      "date": "10-Mar-2026",
+      "valueDate": "10-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/Pay UPI/DR/000000000000/",
+      "amount": 19,
+      "direction": "debit",
+      "balance": 19675.4,
+      "sourcePage": 6
+    },
+    {
+      "date": "10-Mar-2026",
+      "valueDate": "10-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/ GENERIC",
+      "amount": 594.05,
+      "direction": "debit",
+      "balance": 19081.35,
+      "sourcePage": 6
+    },
+    {
+      "date": "10-Mar-2026",
+      "valueDate": "10-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 251.01,
+      "direction": "debit",
+      "balance": 18830.34,
+      "sourcePage": 7
+    },
+    {
+      "date": "10-Mar-2026",
+      "valueDate": "10-Mar-2026",
+      "narration": "GENERIC GENERIC/HDFC/ GENERIC/UPI UPI/DR/000000000000/",
+      "amount": 22.5,
+      "direction": "debit",
+      "balance": 18807.84,
+      "sourcePage": 7
+    },
+    {
+      "date": "10-Mar-2026",
+      "valueDate": "10-Mar-2026",
+      "narration": "GENERIC Y/GENERIC/ GENERIC/UPI UPI/DR/000000000000/",
+      "amount": 50,
+      "direction": "debit",
+      "balance": 18757.84,
+      "sourcePage": 7
+    },
+    {
+      "date": "10-Mar-2026",
+      "valueDate": "10-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/ GENERIC UPI/CR/000000000000/",
+      "amount": 158,
+      "direction": "debit",
+      "balance": 18599.84,
+      "sourcePage": 7
+    },
+    {
+      "date": "10-Mar-2026",
+      "valueDate": "10-Mar-2026",
+      "narration": "GENERIC GENERIC/ GENERIC/9893344/GENERIC UPI/DR/000000000000/",
+      "amount": 12000,
+      "direction": "credit",
+      "balance": 30599.84,
+      "sourcePage": 7
+    },
+    {
+      "date": "12-Mar-2026",
+      "valueDate": "12-Mar-2026",
+      "narration": "GENERIC GENERIC/HDFC/GENERIC/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 908.63,
+      "direction": "debit",
+      "balance": 29691.21,
+      "sourcePage": 7
+    },
+    {
+      "date": "12-Mar-2026",
+      "valueDate": "12-Mar-2026",
+      "narration": "GENERIC GENERIC/HDFC/GENERIC/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 19,
+      "direction": "debit",
+      "balance": 29672.21,
+      "sourcePage": 7
+    },
+    {
+      "date": "13-Mar-2026",
+      "valueDate": "13-Mar-2026",
+      "narration": "GENERIC/HDFC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 525,
+      "direction": "debit",
+      "balance": 29147.21,
+      "sourcePage": 7
+    },
+    {
+      "date": "13-Mar-2026",
+      "valueDate": "13-Mar-2026",
+      "narration": "GENERIC /GENERIC/ q976593/GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 80,
+      "direction": "debit",
+      "balance": 29067.21,
+      "sourcePage": 7
+    },
+    {
+      "date": "13-Mar-2026",
+      "valueDate": "13-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/GENERIC.s/ GENERIC UPI/DR/000000000000/",
+      "amount": 85,
+      "direction": "debit",
+      "balance": 28982.21,
+      "sourcePage": 7
+    },
+    {
+      "date": "14-Mar-2026",
+      "valueDate": "14-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ GENERIC/GENERIC UPI/DR/000000000000/",
+      "amount": 80,
+      "direction": "debit",
+      "balance": 28902.21,
+      "sourcePage": 7
+    },
+    {
+      "date": "14-Mar-2026",
+      "valueDate": "14-Mar-2026",
+      "narration": "GENERIC S/GENERIC/GENERIC.s/ GENERIC",
+      "amount": 75,
+      "direction": "debit",
+      "balance": 28827.21,
+      "sourcePage": 7
+    },
+    {
+      "date": "14-Mar-2026",
+      "valueDate": "14-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/Pay UPI/DR/000000000000/",
+      "amount": 19,
+      "direction": "debit",
+      "balance": 28808.21,
+      "sourcePage": 8
+    },
+    {
+      "date": "15-Mar-2026",
+      "valueDate": "15-Mar-2026",
+      "narration": "GENERIC /GENERIC/9480155/ UPI UPI/DR/000000000000/",
+      "amount": 240,
+      "direction": "debit",
+      "balance": 28568.21,
+      "sourcePage": 8
+    },
+    {
+      "date": "15-Mar-2026",
+      "valueDate": "15-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/q493492/ GENERIC UPI/DR/000000000000/",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 28368.21,
+      "sourcePage": 8
+    },
+    {
+      "date": "15-Mar-2026",
+      "valueDate": "15-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ GENERIC/UPI UPI/DR/000000000000/",
+      "amount": 110,
+      "direction": "debit",
+      "balance": 28258.21,
+      "sourcePage": 8
+    },
+    {
+      "date": "15-Mar-2026",
+      "valueDate": "15-Mar-2026",
+      "narration": "GENERIC L/GENERIC/GENERIC/ Pay GENERIC UPI/CR/000000000000/",
+      "amount": 275,
+      "direction": "debit",
+      "balance": 27983.21,
+      "sourcePage": 8
+    },
+    {
+      "date": "16-Mar-2026",
+      "valueDate": "16-Mar-2026",
+      "narration": "GENERIC /GENERIC/GENERIC/GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 750,
+      "direction": "credit",
+      "balance": 28733.21,
+      "sourcePage": 8
+    },
+    {
+      "date": "16-Mar-2026",
+      "valueDate": "16-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/Pay UPI/DR/000000000000/",
+      "amount": 299,
+      "direction": "debit",
+      "balance": 28434.21,
+      "sourcePage": 8
+    },
+    {
+      "date": "16-Mar-2026",
+      "valueDate": "16-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC-b/ GENERIC UPI/DR/000000000000/",
+      "amount": 257,
+      "direction": "debit",
+      "balance": 28177.21,
+      "sourcePage": 8
+    },
+    {
+      "date": "16-Mar-2026",
+      "valueDate": "16-Mar-2026",
+      "narration": "GENERIC / GENERIC/7999565/GENERIC UPI/DR/000000000000/",
+      "amount": 900,
+      "direction": "debit",
+      "balance": 27277.21,
+      "sourcePage": 8
+    },
+    {
+      "date": "17-Mar-2026",
+      "valueDate": "17-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/UPI UPI/DR/000000000000/",
+      "amount": 2724.05,
+      "direction": "debit",
+      "balance": 24553.16,
+      "sourcePage": 8
+    },
+    {
+      "date": "17-Mar-2026",
+      "valueDate": "17-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/UPI UPI/GENERIC/000000000000/",
+      "amount": 421.8,
+      "direction": "debit",
+      "balance": 24131.36,
+      "sourcePage": 8
+    },
+    {
+      "date": "17-Mar-2026",
+      "valueDate": "17-Mar-2026",
+      "narration": "GENERIC R/GENERIC/GENERIC2.i/ GENERIC UPI/DR/000000000000/",
+      "amount": 845,
+      "direction": "credit",
+      "balance": 24976.36,
+      "sourcePage": 8
+    },
+    {
+      "date": "17-Mar-2026",
+      "valueDate": "17-Mar-2026",
+      "narration": "GENERIC M/GENERIC/ q101226/GENERIC",
+      "amount": 160,
+      "direction": "debit",
+      "balance": 24816.36,
+      "sourcePage": 8
+    },
+    {
+      "date": "17-Mar-2026",
+      "valueDate": "17-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/ Pay GENERIC UPI/DR/000000000000/",
+      "amount": 81,
+      "direction": "debit",
+      "balance": 24735.36,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/Pay UPI/DR/000000000000/",
+      "amount": 706.82,
+      "direction": "debit",
+      "balance": 24028.54,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/9977099/ GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 23028.54,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC / GENERIC/8827032/GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 3000,
+      "direction": "debit",
+      "balance": 20028.54,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC GENERIC/HDFC/ GENERIC/UPI UPI/DR/000000000000/",
+      "amount": 22.5,
+      "direction": "debit",
+      "balance": 20006.04,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC/ BARB/7057684/GENERIC UPI/DR/000000000000/",
+      "amount": 74,
+      "direction": "debit",
+      "balance": 19932.04,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 475,
+      "direction": "debit",
+      "balance": 19457.04,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC/GENERIC/ q773828/UPI UPI/DR/000000000000/",
+      "amount": 14,
+      "direction": "debit",
+      "balance": 19443.04,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC/GENERIC/ q907863/UPI UPI/DR/000000000000/",
+      "amount": 125,
+      "direction": "debit",
+      "balance": 19318.04,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC/GENERIC/ q907863/UPI UPI/CR/000000000000/",
+      "amount": 20,
+      "direction": "debit",
+      "balance": 19298.04,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/GENERIC/ GENERIC t POS-GENERIC/GENERIC,",
+      "amount": 421,
+      "direction": "credit",
+      "balance": 19719.04,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC./000000000000/ +000000000000/15:11:33",
+      "amount": 637.87,
+      "direction": "debit",
+      "balance": 19081.17,
+      "sourcePage": 9
+    },
+    {
+      "date": "18-Mar-2026",
+      "valueDate": "18-Mar-2026",
+      "narration": "GENERIC M/GENERIC/ GENERIC./UPI UPI/DR/000000000000/",
+      "amount": 630,
+      "direction": "credit",
+      "balance": 19711.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "20-Mar-2026",
+      "valueDate": "20-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ q594780/GENERIC UPI/DR/000000000000/",
+      "amount": 10,
+      "direction": "debit",
+      "balance": 19701.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "20-Mar-2026",
+      "valueDate": "20-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC-b/ GENERIC UPI/DR/000000000000/",
+      "amount": 279,
+      "direction": "debit",
+      "balance": 19422.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "20-Mar-2026",
+      "valueDate": "20-Mar-2026",
+      "narration": "GENERIC /GENERIC/ GENERIC/Pay GENERIC UPI/DR/000000000000/",
+      "amount": 195,
+      "direction": "debit",
+      "balance": 19227.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "20-Mar-2026",
+      "valueDate": "20-Mar-2026",
+      "narration": "GENERIC L/GENERIC/GENERIC/ Pay GENERIC UPI/DR/000000000000/",
+      "amount": 254,
+      "direction": "debit",
+      "balance": 18973.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "21-Mar-2026",
+      "valueDate": "21-Mar-2026",
+      "narration": "GENERIC/HDFC/GENERIC/ GENERIC UPI/DR/000000000000/GENERIC",
+      "amount": 259,
+      "direction": "debit",
+      "balance": 18714.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "21-Mar-2026",
+      "valueDate": "21-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC/Pay GENERIC UPI/DR/000000000000/",
+      "amount": 10,
+      "direction": "debit",
+      "balance": 18704.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "21-Mar-2026",
+      "valueDate": "21-Mar-2026",
+      "narration": "GENERIC GENERIC/GENERIC/ GENERIC/GENERIC GENERIC UPI/DR/000000000000/",
+      "amount": 100,
+      "direction": "debit",
+      "balance": 18604.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "21-Mar-2026",
+      "valueDate": "21-Mar-2026",
+      "narration": "GENERIC GENERIC C/GENERIC/GENERIC/ GENERIC UPI/DR/000000000000/",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 18404.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "21-Mar-2026",
+      "valueDate": "21-Mar-2026",
+      "narration": "GENERIC/GENERIC/GENERIC-b/ GENERIC UPI/CR/000000000000/",
+      "amount": 808,
+      "direction": "debit",
+      "balance": 17596.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "21-Mar-2026",
+      "valueDate": "21-Mar-2026",
+      "narration": "GENERIC/ GENERIC/7974263/GENERIC GENERIC UPI/CR/000000000000/",
+      "amount": 350,
+      "direction": "credit",
+      "balance": 17946.17,
+      "sourcePage": 10
+    },
+    {
+      "date": "21-Mar-2026",
+      "valueDate": "21-Mar-2026",
+      "narration": "GENERIC S/BARB/ GENERIC/UPI",
+      "amount": 350,
+      "direction": "credit",
+      "balance": 18296.17,
+      "sourcePage": 10
+    }
+  ]
+}

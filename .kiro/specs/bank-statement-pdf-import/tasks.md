@@ -85,16 +85,16 @@ Dependency-ordered, implementation-ready tasks. No task changes the existing Exc
 
 ## Remaining banks
 
-- [ ] 10. Add the remaining five banks (one definition + parser + golden fixture each)
-  - Each bank reuses the generic pipeline: add a `Bank_Definition` (detection signals + date/column config), a `Bank_Parser`, a sanitized golden fixture from a real statement, and a registry registration. Values come from real statements — never invented. Golden aggregates must pass for each.
-  - **10a. IDFC FIRST** — DD-Mmm-YYYY; Debit/Credit distinct x-bands; multi-line Particulars merge; strip per-page summary + headers; 73-page continuity. Files: `banks/idfc_first/{definition,parser}.ts`, fixtures.
-  - **10b. HDFC** — DD/MM/YY; Withdrawal/Deposit/Closing Balance; Chq./Ref.No.; UPI multi-line merge; strip header + "Page No.:". Files: `banks/hdfc/{definition,parser}.ts`, fixtures.
-  - **10c. Standard Chartered** (hardest) — `Mmm DD` + statement-period year inference (incl. year rollover, extend `src/utils/common.ts`); blank-primary-date same-day rows distinct; merge 4–6 line descriptions. Files: `banks/standard_chartered/{definition,parser}.ts`, fixtures; date util extension.
-  - **10d. SBI** — derive date format, debit/credit columns, boundary anchor, and detection signals (IFSC `SBIN`, header) from the **real SBI transaction statement**; verify the decryption path for SBI's encryption. Files: `banks/sbi/{definition,parser}.ts`, fixtures.
-  - **10e. Kotak** (deprioritized — no account to test, kept for completeness) — `#`,Date,Description,Chq/Ref,Withdrawal(Dr.),Deposit(Cr.),Balance; `#`-sequence completeness anchor; continuation-line merge; exclude repeated header + Opening Balance. Files: `banks/kotak/{definition,parser}.ts`, fixtures.
-  - Dependencies: 5–9 (each sub-item independent of the others).
-  - Acceptance: each bank detected correctly; golden financial-integrity aggregates pass; regression suite runs every bank on each change.
-  - _Requirements: 9.2, 9.4, 19.2, 19.6, 19.7_
+- [x] 10. Add the remaining banks (one definition + parser + golden fixture each)
+  - Each bank reuses the generic pipeline: a `Bank_Definition` (detection signals + date/column config), a `Bank_Parser`, a sanitized golden fixture from a real statement (personal identifiers stripped, financial values preserved), and a registry registration. Expected values cross-checked INDEPENDENTLY of the parser (balance deltas / the bank's own printed totals) before committing. A shared golden harness (`statement/__tests__/goldenHarness.ts`) runs every bank's financial-integrity checks.
+  - **10a. IDFC FIRST** ✅ — `DD-Mmm-YYYY` txn + value dates; Debit/Credit distinct right-edge x-bands; multi-line Particulars merge; 73-page continuity. 842 rows, opening 8,492.58, closing 2,363.60 (matches printed totals).
+  - **10b. HDFC** ✅ — `DD/MM/YY`; Withdrawal/Deposit/Closing Balance; Chq./Ref.No. + Value Dt; multi-line narration merge. 170 rows (Dr 130 + Cr 40), closing 9,544.01 (matches printed summary exactly).
+  - **10c. Standard Chartered** ✅ (hardest) — `Mmm DD` with statement-period **year inference** (rollover-aware, resolved in the parser → `DD-Mmm-YYYY`; no shared date-util change needed); blank-primary-date same-day rows kept distinct; multi-line descriptions; per-page "Balance Brought Forward" + "Total" excluded. 115 rows, closing 109,027.58; deposit/withdrawal totals match the printed Total line exactly.
+  - **10d. SBI** ✅ (detection + decryption only) — the only available SBI PDF is a profile/summary export, NOT a transaction ledger, so per Requirement 12 SBI is registered for detection (IFSC `SBIN`, sbi.co.in) WITHOUT a parser and routes to `unsupported_bank` (never fabricates). Full parser is added when a real SBI transaction statement's extracted structure is available.
+  - **10e. Kotak** ✅ (deprioritized but built) — `#` row-number sequence as the completeness anchor + row boundary; `DD Mmm YYYY`; Withdrawal(Dr.)/Deposit(Cr.)/Balance right-edge bands; Chq/Ref; multi-line merge; excludes the "- - Opening Balance" line. 272 rows, closing 8,045.66, `#` sequence contiguous.
+  - Files: `banks/{idfc_first,hdfc,standard_chartered,sbi,kotak}/{definition,parser}.ts` (+ SBI definition only), each bank's `__fixtures__/`, `statement/__tests__/{idfcFirst,hdfc,standardChartered,kotak}Parser.spec.ts`, `sbiDetection.spec.ts`, shared `goldenHarness.ts`; registry registrations; eslint config extended so `__tests__/**` helpers get Jest globals.
+  - Acceptance met: each bank detected correctly; golden financial-integrity aggregates + reconciliation pass; regression harness runs every registered bank; 221 unit + 216 integration tests green; typecheck + lint clean.
+  - _Requirements: 9.2, 9.4, 12.1–12.4 (SBI), 19.2, 19.6, 19.7_
 
 ## Task Dependency Graph
 

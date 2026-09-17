@@ -1,0 +1,1711 @@
+{
+  "meta": {
+    "bankId": "hdfc",
+    "source": "sanitized from a real HDFC statement (feasibility spike); personal identifiers removed, financial values preserved"
+  },
+  "aggregates": {
+    "count": 170,
+    "openingBalance": 98288.39,
+    "closingBalance": 9544.01,
+    "sumDebits": 705638.32,
+    "sumCredits": 616893.94
+  },
+  "transactions": [
+    {
+      "date": "01/05/25",
+      "valueDate": "01/05/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC@GENERIC- UBIN0552496-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 3119,
+      "direction": "debit",
+      "balance": 95169.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "01/05/25",
+      "valueDate": "01/05/25",
+      "narration": "UPI-MYJIO-MYJIO.GENERIC@GENERIC-HDFC0M GENERIC-000000000000-PAY",
+      "referenceNumber": "000000000000",
+      "amount": 249,
+      "direction": "debit",
+      "balance": 94920.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "01/05/25",
+      "valueDate": "01/05/25",
+      "narration": "A2GENERIC01--A2A_23608060-000000000000-AD GENERIC GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 4,
+      "direction": "credit",
+      "balance": 94924.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "01/05/25",
+      "valueDate": "01/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC5GENERIC3@GENERIC- GENERIC0GENERIC-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 316,
+      "direction": "debit",
+      "balance": 94608.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "03/05/25",
+      "valueDate": "03/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC5Z2GENERIC8@GENERIC-GENERIC B0GENERIC-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 160,
+      "direction": "debit",
+      "balance": 94448.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "03/05/25",
+      "valueDate": "03/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-512 000000000000-GENERIC GENERIC GENERIC U",
+      "referenceNumber": "000000000000",
+      "amount": 1,
+      "direction": "debit",
+      "balance": 94447.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "03/05/25",
+      "valueDate": "03/05/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC.GENERIC GENERIC@GENERIC-GENERIC0GENERIC0099-000000000000-GENERIC GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 94248.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "03/05/25",
+      "valueDate": "03/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC@GENERIC-GENERIC000GENERIC -000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 89,
+      "direction": "debit",
+      "balance": 94159.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "03/05/25",
+      "valueDate": "03/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.6006-7@GENERIC-P GENERIC0768500-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 1070,
+      "direction": "credit",
+      "balance": 95229.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "03/05/25",
+      "valueDate": "03/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.6006-7@GENERIC-P GENERIC0768500-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 3000,
+      "direction": "credit",
+      "balance": 98229.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "03/05/25",
+      "valueDate": "03/05/25",
+      "narration": "IMPS-000000000000-GENERIC GENERIC GENERIC GENERIC GENERIC-GENERIC-GENERIC6004-GENERIC3GENERIC72K2W",
+      "referenceNumber": "000000000000",
+      "amount": 5749,
+      "direction": "credit",
+      "balance": 103978.39,
+      "sourcePage": 1
+    },
+    {
+      "date": "03/05/25",
+      "valueDate": "03/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC5GENERIC3@GENERIC- GENERIC0GENERIC-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 230,
+      "direction": "debit",
+      "balance": 103748.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "04/05/25",
+      "valueDate": "04/05/25",
+      "narration": "ACH D- GENERIC-GENERIC GENERIC-GENERIC8617003",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 59780.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "05/05/25",
+      "valueDate": "05/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-51257505 3638-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1500,
+      "direction": "debit",
+      "balance": 58280.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "05/05/25",
+      "valueDate": "05/05/25",
+      "narration": "ACH D- GENERIC ACH GENERIC-000000000000",
+      "referenceNumber": "000000000000",
+      "amount": 5054,
+      "direction": "debit",
+      "balance": 53226.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "06/05/25",
+      "valueDate": "06/05/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC@GENERIC GENERIC-GENERIC0000100-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 2468,
+      "direction": "debit",
+      "balance": 50758.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "06/05/25",
+      "valueDate": "06/05/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC@GENERIC K-GENERIC0000230-000000000000-GENERIC2GENERIC 79994",
+      "referenceNumber": "000000000000",
+      "amount": 5,
+      "direction": "credit",
+      "balance": 50763.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "06/05/25",
+      "valueDate": "06/05/25",
+      "narration": "UPI-GENERIC GENERIC PAY-GENERIC@GENERIC GENERIC-GENERIC000GENERIC-000000000000-GENERIC GENERIC M GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 299,
+      "direction": "debit",
+      "balance": 50464.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "07/05/25",
+      "valueDate": "07/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC281005050101Z0GENERIC GENERIC7GENERIC@GENERIC-GENERIC0GENERIC-000000000000- GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 50264.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "07/05/25",
+      "valueDate": "07/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-549 000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 235,
+      "direction": "debit",
+      "balance": 50029.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "10/05/25",
+      "valueDate": "10/05/25",
+      "narration": "UPI-GENERIC PAY-GENERIC@GENERIC-GENERIC0000 100-000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 924,
+      "direction": "debit",
+      "balance": 49105.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "14/05/25",
+      "valueDate": "14/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 344,
+      "direction": "debit",
+      "balance": 48761.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "14/05/25",
+      "valueDate": "14/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC@GENERIC -HDFC0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 48562.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "14/05/25",
+      "valueDate": "14/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC GENERIC W GENERIC9A",
+      "referenceNumber": "000000000000",
+      "amount": 180,
+      "direction": "credit",
+      "balance": 48742.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "14/05/25",
+      "valueDate": "14/05/25",
+      "narration": "UPI-GENERIC GENERIC PAY-GENERIC@GENERIC GENERIC-GENERIC000GENERIC-000000000000-GENERIC GENERIC M GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 360,
+      "direction": "debit",
+      "balance": 48382.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "17/05/25",
+      "valueDate": "17/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC60001101 31@GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 470.82,
+      "direction": "debit",
+      "balance": 47911.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "19/05/25",
+      "valueDate": "19/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 420,
+      "direction": "debit",
+      "balance": 47491.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "21/05/25",
+      "valueDate": "21/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-514 000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 524,
+      "direction": "debit",
+      "balance": 46967.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "21/05/25",
+      "valueDate": "21/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-514 000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 524,
+      "direction": "credit",
+      "balance": 47491.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "21/05/25",
+      "valueDate": "21/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-514 000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 524,
+      "direction": "debit",
+      "balance": 46967.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "21/05/25",
+      "valueDate": "21/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-514 000000000000-GENERIC GENERIC GENERIC7",
+      "referenceNumber": "000000000000",
+      "amount": 524,
+      "direction": "credit",
+      "balance": 47491.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "22/05/25",
+      "valueDate": "22/05/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC.900716 95910@GENERIC-GENERIC0001382-000000000000-PAY GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 750,
+      "direction": "debit",
+      "balance": 46741.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "24/05/25",
+      "valueDate": "24/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC2016-1@ OKICICI-GENERIC0003479-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1500,
+      "direction": "debit",
+      "balance": 45241.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "25/05/25",
+      "valueDate": "25/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 408,
+      "direction": "debit",
+      "balance": 44833.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "26/05/25",
+      "valueDate": "26/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC2016-1@ OKICICI-GENERIC0003479-000000000000-GENERIC EMI",
+      "referenceNumber": "000000000000",
+      "amount": 7650,
+      "direction": "debit",
+      "balance": 37183.57,
+      "sourcePage": 3
+    },
+    {
+      "date": "29/05/25",
+      "valueDate": "29/05/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC@GENERIC-GENERIC0GENERIC -000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1499,
+      "direction": "debit",
+      "balance": 35684.57,
+      "sourcePage": 4
+    },
+    {
+      "date": "29/05/25",
+      "valueDate": "29/05/25",
+      "narration": "NEFT DR-GENERIC0000212-GENERIC GENERIC GENERIC GENERIC52025052960252273 -GENERIC, GENERIC-GENERIC52025052960252273-GENERIC N GENERIC GENERIC",
+      "amount": 3500,
+      "direction": "debit",
+      "balance": 32184.57,
+      "sourcePage": 4
+    },
+    {
+      "date": "31/05/25",
+      "valueDate": "31/05/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 277,
+      "direction": "debit",
+      "balance": 31907.57,
+      "sourcePage": 4
+    },
+    {
+      "date": "01/06/25",
+      "valueDate": "01/06/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 275,
+      "direction": "debit",
+      "balance": 31632.57,
+      "sourcePage": 4
+    },
+    {
+      "date": "01/06/25",
+      "valueDate": "01/06/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-551 000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 31433.57,
+      "sourcePage": 4
+    },
+    {
+      "date": "02/06/25",
+      "valueDate": "02/06/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 464,
+      "direction": "debit",
+      "balance": 30969.57,
+      "sourcePage": 4
+    },
+    {
+      "date": "03/06/25",
+      "valueDate": "03/06/25",
+      "narration": "UPI-GENERIC GENERIC UPI-GENERIC-GENERIC@GENERIC-Y GENERIC0GENERIC-000000000000-GENERIC1000058305655 08",
+      "referenceNumber": "000000000000",
+      "amount": 707.25,
+      "direction": "debit",
+      "balance": 30262.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "03/06/25",
+      "valueDate": "03/06/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777@GENERIC GENERIC-GENERIC0040101-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 22000,
+      "direction": "credit",
+      "balance": 52262.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "04/06/25",
+      "valueDate": "04/06/25",
+      "narration": "ACH D- GENERIC-GENERIC GENERIC-GENERIC8759158",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 8294.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "04/06/25",
+      "valueDate": "04/06/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-552 000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 298,
+      "direction": "debit",
+      "balance": 7996.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "04/06/25",
+      "valueDate": "04/06/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-552 000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 298,
+      "direction": "debit",
+      "balance": 7698.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "04/06/25",
+      "valueDate": "04/06/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-552 000000000000-GENERIC GENERIC GENERIC9GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 298,
+      "direction": "credit",
+      "balance": 7996.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "05/06/25",
+      "valueDate": "05/06/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-51569106 0373-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1500,
+      "direction": "debit",
+      "balance": 6496.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "05/06/25",
+      "valueDate": "05/06/25",
+      "narration": "ACH D- GENERIC ACH GENERIC-000000000000",
+      "referenceNumber": "000000000000",
+      "amount": 5054,
+      "direction": "debit",
+      "balance": 1442.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "07/06/25",
+      "valueDate": "07/06/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 257,
+      "direction": "debit",
+      "balance": 1185.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "10/06/25",
+      "valueDate": "10/06/25",
+      "narration": "UPI-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1256,
+      "direction": "credit",
+      "balance": 2441.32,
+      "sourcePage": 4
+    },
+    {
+      "date": "10/06/25",
+      "valueDate": "10/06/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777-2@ OKSBI-GENERIC0040101-000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1256,
+      "direction": "debit",
+      "balance": 1185.32,
+      "sourcePage": 5
+    },
+    {
+      "date": "10/06/25",
+      "valueDate": "10/06/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-516 000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 506,
+      "direction": "debit",
+      "balance": 679.32,
+      "sourcePage": 5
+    },
+    {
+      "date": "10/06/25",
+      "valueDate": "10/06/25",
+      "narration": "UPI-GENERIC GENERIC PAY-GENERIC@GENERIC GENERIC-GENERIC000GENERIC-000000000000-GENERIC GENERIC M GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 360,
+      "direction": "debit",
+      "balance": 319.32,
+      "sourcePage": 5
+    },
+    {
+      "date": "12/06/25",
+      "valueDate": "12/06/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777@GENERIC GENERIC-GENERIC0040101-000000000000-GENERIC EMI",
+      "referenceNumber": "000000000000",
+      "amount": 3000,
+      "direction": "credit",
+      "balance": 3319.32,
+      "sourcePage": 5
+    },
+    {
+      "date": "12/06/25",
+      "valueDate": "12/06/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC@GENERIC GENERIC-GENERIC0000100-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 2468,
+      "direction": "debit",
+      "balance": 851.32,
+      "sourcePage": 5
+    },
+    {
+      "date": "12/06/25",
+      "valueDate": "12/06/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC@GENERIC K-GENERIC0000230-000000000000-GENERIC2GENERIC 79994",
+      "referenceNumber": "000000000000",
+      "amount": 5,
+      "direction": "credit",
+      "balance": 856.32,
+      "sourcePage": 5
+    },
+    {
+      "date": "14/06/25",
+      "valueDate": "14/06/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC@GENERIC -HDFC0GENERIC-000000000000-GENERIC GENERIC Y. C",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 657.32,
+      "sourcePage": 5
+    },
+    {
+      "date": "15/06/25",
+      "valueDate": "15/06/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777@GENERIC GENERIC-GENERIC0040101-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 2000,
+      "direction": "credit",
+      "balance": 2657.32,
+      "sourcePage": 5
+    },
+    {
+      "date": "16/06/25",
+      "valueDate": "16/06/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC86@GENERIC-GENERIC GENERIC0GENERIC-000000000000-GENERIC GENERIC GENERIC O",
+      "referenceNumber": "000000000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 1657.32,
+      "sourcePage": 5
+    },
+    {
+      "date": "17/06/25",
+      "valueDate": "17/06/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC40001215",
+      "referenceNumber": "000000000000",
+      "amount": 470.82,
+      "direction": "debit",
+      "balance": 1186.5,
+      "sourcePage": 5
+    },
+    {
+      "date": "17/06/25",
+      "valueDate": "17/06/25",
+      "narration": "IMPS-000000000000-GENERIC GENERIC GENERIC-GENERIC B-GENERIC4712-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 7000,
+      "direction": "credit",
+      "balance": 8186.5,
+      "sourcePage": 6
+    },
+    {
+      "date": "17/06/25",
+      "valueDate": "17/06/25",
+      "narration": "UPI-GENERIC GENERIC-000000000000@GENERIC-HDFC 0002565-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 7000,
+      "direction": "debit",
+      "balance": 1186.5,
+      "sourcePage": 6
+    },
+    {
+      "date": "17/06/25",
+      "valueDate": "17/06/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC@GENERIC GENERIC-GENERIC0000100-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 308,
+      "direction": "debit",
+      "balance": 878.5,
+      "sourcePage": 6
+    },
+    {
+      "date": "17/06/25",
+      "valueDate": "17/06/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC@GENERIC K-GENERIC0000230-000000000000-GENERIC2GENERIC 79994",
+      "referenceNumber": "000000000000",
+      "amount": 3,
+      "direction": "credit",
+      "balance": 881.5,
+      "sourcePage": 6
+    },
+    {
+      "date": "17/06/25",
+      "valueDate": "17/06/25",
+      "narration": "GENERIC27407847_062025_500988536872_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 82,
+      "direction": "debit",
+      "balance": 799.5,
+      "sourcePage": 6
+    },
+    {
+      "date": "17/06/25",
+      "valueDate": "17/06/25",
+      "narration": "GENERIC31401572_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 19,
+      "direction": "debit",
+      "balance": 780.5,
+      "sourcePage": 6
+    },
+    {
+      "date": "21/06/25",
+      "valueDate": "21/06/25",
+      "narration": "A2GENERIC01--A2A_24536998-000000000000-AD GENERIC GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 836.94,
+      "direction": "credit",
+      "balance": 1617.44,
+      "sourcePage": 6
+    },
+    {
+      "date": "23/06/25",
+      "valueDate": "23/06/25",
+      "narration": "UPI-GENERIC PAY-GENERIC@GENERIC-GENERIC0000 100-000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 630,
+      "direction": "debit",
+      "balance": 987.44,
+      "sourcePage": 6
+    },
+    {
+      "date": "01/07/25",
+      "valueDate": "30/06/25",
+      "narration": "GENERIC GENERIC GENERIC 30-GENERIC-2025",
+      "referenceNumber": "000000000000",
+      "amount": 419,
+      "direction": "credit",
+      "balance": 1406.44,
+      "sourcePage": 6
+    },
+    {
+      "date": "01/07/25",
+      "valueDate": "01/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.6006-7@GENERIC-P GENERIC0768500-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 3000,
+      "direction": "credit",
+      "balance": 4406.44,
+      "sourcePage": 6
+    },
+    {
+      "date": "04/07/25",
+      "valueDate": "04/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777@GENERIC GENERIC-GENERIC0040101-000000000000-GENERIC GENERIC GENERIC EMI",
+      "referenceNumber": "000000000000",
+      "amount": 50000,
+      "direction": "credit",
+      "balance": 54406.44,
+      "sourcePage": 6
+    },
+    {
+      "date": "04/07/25",
+      "valueDate": "04/07/25",
+      "narration": "ACH D- GENERIC-GENERIC0057806",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 10438.44,
+      "sourcePage": 6
+    },
+    {
+      "date": "05/07/25",
+      "valueDate": "05/07/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-51863167 6013-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1500,
+      "direction": "debit",
+      "balance": 8938.44,
+      "sourcePage": 6
+    },
+    {
+      "date": "07/07/25",
+      "valueDate": "05/07/25",
+      "narration": "GENERIC27407847_072025_500988536872_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 82,
+      "direction": "debit",
+      "balance": 8856.44,
+      "sourcePage": 6
+    },
+    {
+      "date": "12/07/25",
+      "valueDate": "12/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.6006-7@GENERIC-P",
+      "referenceNumber": "000000000000",
+      "amount": 2000,
+      "direction": "credit",
+      "balance": 10856.44,
+      "sourcePage": 6
+    },
+    {
+      "date": "12/07/25",
+      "valueDate": "12/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC2016-1@ OKICICI-GENERIC0003479-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1100,
+      "direction": "debit",
+      "balance": 9756.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "14/07/25",
+      "valueDate": "14/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC@GENERIC -HDFC0GENERIC-000000000000-GENERIC GENERIC Y. C",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 9557.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "17/07/25",
+      "valueDate": "17/07/25",
+      "narration": "NEFT CR-GENERIC0010201-GENERIC GENERIC GENERIC-GENERIC GENERIC52025071798161130 GENERIC GENERIC-GENERIC52025071798161130",
+      "amount": 100000,
+      "direction": "credit",
+      "balance": 109557.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC5X0GENERIC@GENERIC- GENERIC0GENERIC-000000000000-GENERIC 1GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 140,
+      "direction": "debit",
+      "balance": 109417.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC S-GENERIC6GENERIC1@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 110,
+      "direction": "debit",
+      "balance": 109307.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.96144767@GENERIC GENERIC-HDFC0GENERIC-000000000000-GENERIC GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 6701,
+      "direction": "debit",
+      "balance": 102606.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.S1E9GENERIC@GENERIC-GENERIC0M GENERIC-000000000000-GENERIC 2GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 80,
+      "direction": "debit",
+      "balance": 102526.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC63AD6C@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC 3GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 240,
+      "direction": "debit",
+      "balance": 102286.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC-Q814515721@GENERIC-GENERIC0Y GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 150,
+      "direction": "debit",
+      "balance": 102136.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC64GENERIC@GENERIC-Y GENERIC0GENERIC-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 260,
+      "direction": "debit",
+      "balance": 101876.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-Q217769611@GENERIC-",
+      "referenceNumber": "000000000000",
+      "amount": 125,
+      "direction": "debit",
+      "balance": 101751.44,
+      "sourcePage": 7
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC.6879729. 00418220@GENERIC-GENERIC0GENERIC-000000000000- GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 440,
+      "direction": "debit",
+      "balance": 101311.44,
+      "sourcePage": 8
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC-Q381666678@GENERIC-Y GENERIC0GENERIC-000000000000-GENERIC GENERIC O",
+      "referenceNumber": "000000000000",
+      "amount": 573,
+      "direction": "debit",
+      "balance": 100738.44,
+      "sourcePage": 8
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.96144767@GENERIC GENERIC-HDFC0GENERIC-000000000000-GENERIC GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1320,
+      "direction": "debit",
+      "balance": 99418.44,
+      "sourcePage": 8
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC S-GENERIC3GENERIC 6Y@GENERIC-GENERIC0GENERIC-000000000000-GENERIC R",
+      "referenceNumber": "000000000000",
+      "amount": 65,
+      "direction": "debit",
+      "balance": 99353.44,
+      "sourcePage": 8
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC GENERIC.42606648@GENERIC-HDFC0GENERIC-1083 69366683-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1113.3,
+      "direction": "debit",
+      "balance": 98240.14,
+      "sourcePage": 8
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC GENERIC D-Q791510874@GENERIC- GENERIC0GENERIC-000000000000-GENERIC GENERIC 20 40",
+      "referenceNumber": "000000000000",
+      "amount": 800,
+      "direction": "debit",
+      "balance": 97440.14,
+      "sourcePage": 8
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC GENERIC D-Q72916477@GENERIC-Y GENERIC0GENERIC-000000000000-3 GENERIC GENERIC 4 0",
+      "referenceNumber": "000000000000",
+      "amount": 120,
+      "direction": "debit",
+      "balance": 97320.14,
+      "sourcePage": 8
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC U-000000000000-0 1@GENERIC-GENERIC0000001-000000000000-GENERIC T GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 240,
+      "direction": "debit",
+      "balance": 97080.14,
+      "sourcePage": 8
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC UPI-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 777,
+      "direction": "debit",
+      "balance": 96303.14,
+      "sourcePage": 8
+    },
+    {
+      "date": "19/07/25",
+      "valueDate": "19/07/25",
+      "narration": "UPI-GENERIC-GENERIC.GENERIC@GENERIC-HDFC0M",
+      "referenceNumber": "000000000000",
+      "amount": 298,
+      "direction": "debit",
+      "balance": 96005.14,
+      "sourcePage": 8
+    },
+    {
+      "date": "20/07/25",
+      "valueDate": "20/07/25",
+      "narration": "UPI-GENERIC GENERIC-000000000000@GENERIC-GENERIC0GENERIC GENERIC-000000000000-GENERIC GENERIC 2 GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 4200,
+      "direction": "debit",
+      "balance": 91805.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "20/07/25",
+      "valueDate": "20/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC1409778@GENERIC-GENERIC 0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 3500,
+      "direction": "debit",
+      "balance": 88305.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "20/07/25",
+      "valueDate": "20/07/25",
+      "narration": "UPI-GENERIC0621-GENERIC0006397-000000000000- GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 87305.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "20/07/25",
+      "valueDate": "20/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-000000000000@GENERIC-GENERIC 0280804-000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 21000,
+      "direction": "debit",
+      "balance": 66305.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "20/07/25",
+      "valueDate": "20/07/25",
+      "narration": "UPI-GENERIC-GENERIC.GENERIC@GENERIC-HDFC0M GENERIC-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 277,
+      "direction": "debit",
+      "balance": 66028.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "20/07/25",
+      "valueDate": "20/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-000000000000@GENERIC- GENERIC0017732-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1300,
+      "direction": "debit",
+      "balance": 64728.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "20/07/25",
+      "valueDate": "20/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC1GENERIC.GENERIC@GENERIC GENERIC-GENERIC0000553-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 515,
+      "direction": "debit",
+      "balance": 64213.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "21/07/25",
+      "valueDate": "21/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC1GENERIC.GENERIC@GENERIC GENERIC-GENERIC0000553-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 136,
+      "direction": "debit",
+      "balance": 64077.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "21/07/25",
+      "valueDate": "21/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-000000000000-2@GENERIC L-GENERIC0003237-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 25000,
+      "direction": "debit",
+      "balance": 39077.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "22/07/25",
+      "valueDate": "22/07/25",
+      "narration": "UPI-GENERIC-GENERIC2.GENERIC@GENERIC-HDFC0GENERIC GENERIC-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 6794,
+      "direction": "debit",
+      "balance": 32283.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "22/07/25",
+      "valueDate": "22/07/25",
+      "narration": "UPI-GENERIC-GENERIC-43409491@GENERIC-GENERIC0GENERIC UPI-000000000000-GENERIC GENERIC UPI GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 6323,
+      "direction": "debit",
+      "balance": 25960.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "22/07/25",
+      "valueDate": "22/07/25",
+      "narration": "UPI-GENERIC-Q440141216@GENERIC-GENERIC0GENERIC- 000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 400,
+      "direction": "debit",
+      "balance": 25560.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "22/07/25",
+      "valueDate": "22/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC GENERIC-000000000000@GENERIC- GENERIC0009819-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 15560.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "22/07/25",
+      "valueDate": "22/07/25",
+      "narration": "UPI-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 150,
+      "direction": "debit",
+      "balance": 15410.14,
+      "sourcePage": 9
+    },
+    {
+      "date": "22/07/25",
+      "valueDate": "22/07/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC6GENERIC6@GENERIC -GENERIC0GENERIC-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 320,
+      "direction": "debit",
+      "balance": 15090.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "23/07/25",
+      "valueDate": "23/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC -000000000000@GENERIC GENERIC-GENERIC0317400-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 270,
+      "direction": "debit",
+      "balance": 14820.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "23/07/25",
+      "valueDate": "23/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-Q775936301@GENERIC-GENERIC B0GENERIC-000000000000-8GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 225,
+      "direction": "debit",
+      "balance": 14595.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "24/07/25",
+      "valueDate": "24/07/25",
+      "narration": "UPI-GENERIC-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC UPI-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 268,
+      "direction": "debit",
+      "balance": 14327.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "24/07/25",
+      "valueDate": "24/07/25",
+      "narration": "UPI-GENERIC-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC UPI-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 222,
+      "direction": "debit",
+      "balance": 14105.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "25/07/25",
+      "valueDate": "25/07/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC -000000000000@GENERIC- UBIN0558125-000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 4105.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "28/07/25",
+      "valueDate": "28/07/25",
+      "narration": "UPI-GENERIC PAY-GENERIC@GENERIC-GENERIC000 GENERIC-000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 670,
+      "direction": "debit",
+      "balance": 3435.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "28/07/25",
+      "valueDate": "28/07/25",
+      "narration": "UPI-GENERIC PAY-GENERIC@GENERIC-GENERIC000 GENERIC-000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1010,
+      "direction": "debit",
+      "balance": 2425.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "04/08/25",
+      "valueDate": "04/08/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777@GENERIC GENERIC-GENERIC0040101-000000000000-GENERIC GENERIC N EMI",
+      "referenceNumber": "000000000000",
+      "amount": 45000,
+      "direction": "credit",
+      "balance": 47425.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "04/08/25",
+      "valueDate": "04/08/25",
+      "narration": "ACH D- GENERIC-GENERIC0057806",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 3457.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "05/08/25",
+      "valueDate": "05/08/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-GENERIC0GENERIC-52175835 3446-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1500,
+      "direction": "debit",
+      "balance": 1957.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "05/08/25",
+      "valueDate": "05/08/25",
+      "narration": "GENERIC27407847_082025_500988536872_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 82,
+      "direction": "debit",
+      "balance": 1875.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "14/08/25",
+      "valueDate": "14/08/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC@GENERIC -HDFC0GENERIC-000000000000-GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 1676.14,
+      "sourcePage": 10
+    },
+    {
+      "date": "02/09/25",
+      "valueDate": "02/09/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.6006-7@GENERIC-P GENERIC0768500-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 20000,
+      "direction": "credit",
+      "balance": 21676.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "03/09/25",
+      "valueDate": "03/09/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777@GENERIC GENERIC-GENERIC0040101-000000000000-GENERIC GENERIC I",
+      "referenceNumber": "000000000000",
+      "amount": 24000,
+      "direction": "credit",
+      "balance": 45676.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "04/09/25",
+      "valueDate": "03/09/25",
+      "narration": "GENERIC27407847_092025_500988536872_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 82,
+      "direction": "debit",
+      "balance": 45594.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "04/09/25",
+      "valueDate": "04/09/25",
+      "narration": "ACH D- GENERIC-GENERIC0057806",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 1626.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "15/09/25",
+      "valueDate": "15/09/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC@GENERIC -HDFC0GENERIC-000000000000-GENERIC GENERIC Y. C",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 1427.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "01/10/25",
+      "valueDate": "30/09/25",
+      "narration": "GENERIC GENERIC GENERIC 30-GENERIC-2025",
+      "referenceNumber": "000000000000",
+      "amount": 54,
+      "direction": "credit",
+      "balance": 1481.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "03/10/25",
+      "valueDate": "03/10/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777@GENERIC GENERIC-GENERIC0040101-000000000000-GENERIC GENERIC N EMI 1",
+      "referenceNumber": "000000000000",
+      "amount": 45000,
+      "direction": "credit",
+      "balance": 46481.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "04/10/25",
+      "valueDate": "04/10/25",
+      "narration": "ACH D- GENERIC-GENERIC0057806",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 2513.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "06/10/25",
+      "valueDate": "05/10/25",
+      "narration": "GENERIC27407847_102025_500988536872_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 82,
+      "direction": "debit",
+      "balance": 2431.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "10/10/25",
+      "valueDate": "10/10/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777-2@ OKSBI-GENERIC0040101-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 2400,
+      "direction": "debit",
+      "balance": 31.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "18/10/25",
+      "valueDate": "18/10/25",
+      "narration": "NEFT CR-GENERIC0000GENERIC-GENERIC GENERIC 2025-2 GENERIC52025101875922497 6 GENERIC9211D-GENERIC GENERIC-GENERIC5202510 000000000000",
+      "amount": 42590,
+      "direction": "credit",
+      "balance": 42621.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "19/10/25",
+      "valueDate": "19/10/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC@GENERIC -HDFC0GENERIC-000000000000-GENERIC GENERIC Y. C",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 42422.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "19/10/25",
+      "valueDate": "19/10/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC0507@GENERIC-GENERIC 0006397-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 40000,
+      "direction": "debit",
+      "balance": 2422.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "20/10/25",
+      "valueDate": "20/10/25",
+      "narration": "UPI-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 2100,
+      "direction": "credit",
+      "balance": 4522.14,
+      "sourcePage": 11
+    },
+    {
+      "date": "20/10/25",
+      "valueDate": "20/10/25",
+      "narration": "UPI-GENERIC GENERIC-000000000000@GENERIC-U GENERIC0000139-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 3090,
+      "direction": "debit",
+      "balance": 1432.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "25/10/25",
+      "valueDate": "25/10/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.6006-7@GENERIC-P GENERIC0768500-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 255,
+      "direction": "credit",
+      "balance": 1687.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "25/10/25",
+      "valueDate": "25/10/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.6006-7@GENERIC-P GENERIC0768500-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 60,
+      "direction": "credit",
+      "balance": 1747.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "04/11/25",
+      "valueDate": "04/11/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777@GENERIC GENERIC-GENERIC0040101-000000000000-EMI",
+      "referenceNumber": "000000000000",
+      "amount": 35000,
+      "direction": "credit",
+      "balance": 36747.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "04/11/25",
+      "valueDate": "04/11/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777-1@ GENERIC-GENERIC0000212-000000000000-EMI",
+      "referenceNumber": "000000000000",
+      "amount": 10000,
+      "direction": "credit",
+      "balance": 46747.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "04/11/25",
+      "valueDate": "04/11/25",
+      "narration": "NEFT CR-GENERIC0060304-GENERIC GENERIC-GENERIC GENERIC62025110451519121 D GENERIC-GENERIC62025110451519121",
+      "amount": 50000,
+      "direction": "credit",
+      "balance": 96747.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "04/11/25",
+      "valueDate": "04/11/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777-2@ OKSBI-GENERIC0040101-000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 35000,
+      "direction": "debit",
+      "balance": 61747.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "04/11/25",
+      "valueDate": "04/11/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777-1@ GENERIC-GENERIC0000212-000000000000-GENERIC GENERIC GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 51747.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "04/11/25",
+      "valueDate": "04/11/25",
+      "narration": "ACH D- GENERIC-GENERIC0057806",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 7779.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "07/11/25",
+      "valueDate": "06/11/25",
+      "narration": "GENERIC27407847_112025_500988536872_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 82,
+      "direction": "debit",
+      "balance": 7697.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "14/11/25",
+      "valueDate": "14/11/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC@GENERIC -HDFC0GENERIC-000000000000-GENERIC GENERIC Y. C",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 7498.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "27/11/25",
+      "valueDate": "27/11/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC6GENERIC7GENERIC@GENERIC-GENERIC GENERIC0GENERIC-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 710,
+      "direction": "debit",
+      "balance": 6788.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "28/11/25",
+      "valueDate": "28/11/25",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 143,
+      "direction": "debit",
+      "balance": 6645.14,
+      "sourcePage": 12
+    },
+    {
+      "date": "03/12/25",
+      "valueDate": "03/12/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC7777@GENERIC GENERIC-GENERIC0040101-000000000000-EMI",
+      "referenceNumber": "000000000000",
+      "amount": 48000,
+      "direction": "credit",
+      "balance": 54645.14,
+      "sourcePage": 13
+    },
+    {
+      "date": "04/12/25",
+      "valueDate": "04/12/25",
+      "narration": "ACH D- GENERIC-GENERIC0057806",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 10677.14,
+      "sourcePage": 13
+    },
+    {
+      "date": "05/12/25",
+      "valueDate": "04/12/25",
+      "narration": "GENERIC27407847_122025_500988536872_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 82,
+      "direction": "debit",
+      "balance": 10595.14,
+      "sourcePage": 13
+    },
+    {
+      "date": "14/12/25",
+      "valueDate": "14/12/25",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC@GENERIC -HDFC0GENERIC-000000000000-GENERIC GENERIC Y. C",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 10396.14,
+      "sourcePage": 13
+    },
+    {
+      "date": "22/12/25",
+      "valueDate": "22/12/25",
+      "narration": "UPI-GENERIC-GENERIC.GENERIC@GENERIC- GENERIC0000000-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 2500,
+      "direction": "debit",
+      "balance": 7896.14,
+      "sourcePage": 13
+    },
+    {
+      "date": "28/12/25",
+      "valueDate": "28/12/25",
+      "narration": "UPI-GENERIC-GENERIC.GENERIC@GENERIC- GENERIC0000000-000000000000-GENERIC26526895 172",
+      "referenceNumber": "000000000000",
+      "amount": 1515,
+      "direction": "credit",
+      "balance": 9411.14,
+      "sourcePage": 13
+    },
+    {
+      "date": "31/12/25",
+      "valueDate": "31/12/25",
+      "narration": "UPI-GENERIC-GENERIC@GENERIC-HDFC0GENERIC I-000000000000-GENERIC GENERIC GENERIC U",
+      "referenceNumber": "000000000000",
+      "amount": 605.13,
+      "direction": "debit",
+      "balance": 8806.01,
+      "sourcePage": 13
+    },
+    {
+      "date": "01/01/26",
+      "valueDate": "31/12/25",
+      "narration": "GENERIC GENERIC GENERIC 31-GENERIC-2025",
+      "referenceNumber": "000000000000",
+      "amount": 46,
+      "direction": "credit",
+      "balance": 8852.01,
+      "sourcePage": 13
+    },
+    {
+      "date": "01/01/26",
+      "valueDate": "01/01/26",
+      "narration": "UPI-GENERIC GENERIC GENERIC GENERIC-Q443124885@GENERIC- GENERIC0GENERIC-000000000000-GENERIC GENERIC GENERIC M U",
+      "referenceNumber": "000000000000",
+      "amount": 10,
+      "direction": "debit",
+      "balance": 8842.01,
+      "sourcePage": 13
+    },
+    {
+      "date": "03/01/26",
+      "valueDate": "03/01/26",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC.GENERIC7777 -2@GENERIC-GENERIC0036046-000000000000-EMI",
+      "referenceNumber": "000000000000",
+      "amount": 45000,
+      "direction": "credit",
+      "balance": 53842.01,
+      "sourcePage": 13
+    },
+    {
+      "date": "03/01/26",
+      "valueDate": "03/01/26",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC.S1GENERIC0X@GENERIC GENERIC-GENERIC0GENERIC-000000000000-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 1200,
+      "direction": "debit",
+      "balance": 52642.01,
+      "sourcePage": 13
+    },
+    {
+      "date": "04/01/26",
+      "valueDate": "04/01/26",
+      "narration": "ACH D- GENERIC-GENERIC0057806",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 8674.01,
+      "sourcePage": 13
+    },
+    {
+      "date": "05/01/26",
+      "valueDate": "05/01/26",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.6006-7@GENERIC-P GENERIC0768500-000000000000-UPI",
+      "referenceNumber": "000000000000",
+      "amount": 1400,
+      "direction": "credit",
+      "balance": 10074.01,
+      "sourcePage": 13
+    },
+    {
+      "date": "07/01/26",
+      "valueDate": "04/01/26",
+      "narration": "GENERIC27407847_012026_500988536872_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 82,
+      "direction": "debit",
+      "balance": 9992.01,
+      "sourcePage": 13
+    },
+    {
+      "date": "14/01/26",
+      "valueDate": "14/01/26",
+      "narration": "UPI-GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 9793.01,
+      "sourcePage": 13
+    },
+    {
+      "date": "04/02/26",
+      "valueDate": "04/02/26",
+      "narration": "UPI-GENERIC GENERIC GENERIC-GENERIC.GENERIC7777 -2@GENERIC-GENERIC0036046-000000000000-GENERIC E GENERIC EMI 1",
+      "referenceNumber": "000000000000",
+      "amount": 44000,
+      "direction": "credit",
+      "balance": 53793.01,
+      "sourcePage": 14
+    },
+    {
+      "date": "04/02/26",
+      "valueDate": "04/02/26",
+      "narration": "ACH D- GENERIC-GENERIC0057806",
+      "referenceNumber": "000000000000",
+      "amount": 43968,
+      "direction": "debit",
+      "balance": 9825.01,
+      "sourcePage": 14
+    },
+    {
+      "date": "09/02/26",
+      "valueDate": "06/02/26",
+      "narration": "GENERIC27407847_022026_500988536872_GENERIC",
+      "referenceNumber": "000000000000",
+      "amount": 82,
+      "direction": "debit",
+      "balance": 9743.01,
+      "sourcePage": 14
+    },
+    {
+      "date": "14/02/26",
+      "valueDate": "14/02/26",
+      "narration": "UPI-GENERIC GENERIC-GENERIC.GENERIC@GENERIC -HDFC0GENERIC-000000000000-GENERIC GENERIC Y. C GENERIC GENERIC :- GENERIC GENERIC Dr GENERIC Cr GENERIC GENERIC GENERIC GENERIC GENERIC 98,288.39 130 40 705,638.32 616,893.94 9,544.01 GENERIC GENERIC: 15-GENERIC-2026 22:49:49 GENERIC GENERIC: 000000000000 GENERIC GENERIC GENERIC: 3692",
+      "referenceNumber": "000000000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 9544.01,
+      "sourcePage": 14
+    }
+  ]
+}

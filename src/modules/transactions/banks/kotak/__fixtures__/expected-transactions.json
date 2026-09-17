@@ -1,0 +1,2455 @@
+{
+  "meta": {
+    "bankId": "kotak",
+    "source": "sanitized from a real Kotak statement (feasibility spike); personal identifiers removed, financial values preserved"
+  },
+  "aggregates": {
+    "count": 272,
+    "openingBalance": 3692.36,
+    "closingBalance": 8045.66,
+    "sumDebits": 308692.07,
+    "sumCredits": 313045.37
+  },
+  "transactions": [
+    {
+      "date": "17 Jan 2026",
+      "narration": "Recd:IMPS/000000/MYNTRA DES/KKBK/X9002/3GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 428.53,
+      "direction": "credit",
+      "balance": 4120.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "17 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 358,
+      "direction": "debit",
+      "balance": 3762.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "18 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 46,
+      "direction": "debit",
+      "balance": 3716.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "18 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 50,
+      "direction": "debit",
+      "balance": 3666.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "18 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 97,
+      "direction": "debit",
+      "balance": 3569.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "19 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1800,
+      "direction": "debit",
+      "balance": 1769.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "19 Jan 2026",
+      "narration": "UPI/Blinkit/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 235,
+      "direction": "debit",
+      "balance": 1534.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "20 Jan 2026",
+      "narration": "UPI/MYJIO/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 1345.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "20 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Payment GENERIC Ph",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "credit",
+      "balance": 2345.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "20 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 2145.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "20 Jan 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 30,
+      "direction": "debit",
+      "balance": 2115.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "21 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Pay GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 305,
+      "direction": "debit",
+      "balance": 1810.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "23 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 1611.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "24 Jan 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 200,
+      "direction": "credit",
+      "balance": 1811.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "24 Jan 2026",
+      "narration": "UPI/Blinkit/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 201,
+      "direction": "debit",
+      "balance": 1610.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "24 Jan 2026",
+      "narration": "UPI/MYJIO/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 103,
+      "direction": "debit",
+      "balance": 1507.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "26 Jan 2026",
+      "narration": "UPI/MYJIO/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 100,
+      "direction": "debit",
+      "balance": 1407.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "28 Jan 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10500,
+      "direction": "credit",
+      "balance": 11907.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "29 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 1907.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "29 Jan 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 311,
+      "direction": "debit",
+      "balance": 1596.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "01 Feb 2026",
+      "narration": "UPI/GENERIC/000000/Sent GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1390,
+      "direction": "debit",
+      "balance": 206.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "01 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Payment GENERIC Ph",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 8,
+      "direction": "credit",
+      "balance": 214.89,
+      "sourcePage": 1
+    },
+    {
+      "date": "09 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Payment GENERIC Ph",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 20,
+      "direction": "credit",
+      "balance": 234.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "10 Feb 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 500,
+      "direction": "credit",
+      "balance": 734.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "10 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC H/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 136,
+      "direction": "debit",
+      "balance": 598.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "11 Feb 2026",
+      "narration": "UPI/MYJIO/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 195,
+      "direction": "debit",
+      "balance": 403.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "14 Feb 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 5500,
+      "direction": "credit",
+      "balance": 5903.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Feb 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 17",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 4903.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Feb 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 89",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 3903.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Feb 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 29",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 2903.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Feb 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 43",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 1903.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Feb 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 96",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 903.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC Payment",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1,
+      "direction": "debit",
+      "balance": 902.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 14,
+      "direction": "debit",
+      "balance": 888.89,
+      "sourcePage": 2
+    },
+    {
+      "date": "17 Feb 2026",
+      "narration": "GENERIC:GENERIC GENERIC GENERIC GENERIC GENERIC GENERIC OF JAN26",
+      "amount": 1.95,
+      "direction": "debit",
+      "balance": 886.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "20 Feb 2026",
+      "narration": "UPI/MYJIO/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 697.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "20 Feb 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10500,
+      "direction": "credit",
+      "balance": 11197.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "20 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 1197.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "23 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 998.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "25 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 5000,
+      "direction": "credit",
+      "balance": 5998.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "25 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC P/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1500,
+      "direction": "debit",
+      "balance": 4498.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "25 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 3500,
+      "direction": "debit",
+      "balance": 998.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "25 Feb 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2000,
+      "direction": "credit",
+      "balance": 2998.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "26 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1500,
+      "direction": "debit",
+      "balance": 1498.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "28 Feb 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 220,
+      "direction": "debit",
+      "balance": 1278.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "02 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10,
+      "direction": "debit",
+      "balance": 1268.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "02 Mar 2026",
+      "narration": "UPI/GENERIC/000000/Payment GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 910,
+      "direction": "debit",
+      "balance": 358.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "02 Mar 2026",
+      "narration": "UPI/GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 215,
+      "direction": "debit",
+      "balance": 143.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "04 Mar 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 278,
+      "direction": "credit",
+      "balance": 421.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "04 Mar 2026",
+      "narration": "UPI/Blinkit/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 278,
+      "direction": "debit",
+      "balance": 143.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "06 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 200,
+      "direction": "credit",
+      "balance": 343.94,
+      "sourcePage": 2
+    },
+    {
+      "date": "06 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 190.93,
+      "direction": "debit",
+      "balance": 153.01,
+      "sourcePage": 2
+    },
+    {
+      "date": "08 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 3000,
+      "direction": "credit",
+      "balance": 3153.01,
+      "sourcePage": 2
+    },
+    {
+      "date": "08 Mar 2026",
+      "narration": "UPI/GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2967,
+      "direction": "debit",
+      "balance": 186.01,
+      "sourcePage": 2
+    },
+    {
+      "date": "08 Mar 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 3000,
+      "direction": "credit",
+      "balance": 3186.01,
+      "sourcePage": 2
+    },
+    {
+      "date": "08 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 3000,
+      "direction": "debit",
+      "balance": 186.01,
+      "sourcePage": 2
+    },
+    {
+      "date": "15 Mar 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 5000,
+      "direction": "credit",
+      "balance": 5186.01,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Mar 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 26",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 4186.01,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Mar 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 52",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 3186.01,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Mar 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 23",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 2186.01,
+      "sourcePage": 2
+    },
+    {
+      "date": "16 Mar 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 65",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 1186.01,
+      "sourcePage": 3
+    },
+    {
+      "date": "16 Mar 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 80",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 186.01,
+      "sourcePage": 3
+    },
+    {
+      "date": "16 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 900,
+      "direction": "credit",
+      "balance": 1086.01,
+      "sourcePage": 3
+    },
+    {
+      "date": "16 Mar 2026",
+      "narration": "UPI/GENERIC/000000/GENERIC t",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 859,
+      "direction": "debit",
+      "balance": 227.01,
+      "sourcePage": 3
+    },
+    {
+      "date": "17 Mar 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 250,
+      "direction": "credit",
+      "balance": 477.01,
+      "sourcePage": 3
+    },
+    {
+      "date": "17 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 194,
+      "direction": "debit",
+      "balance": 283.01,
+      "sourcePage": 3
+    },
+    {
+      "date": "17 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC N M/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 30,
+      "direction": "debit",
+      "balance": 253.01,
+      "sourcePage": 3
+    },
+    {
+      "date": "17 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC C/000000/000000",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 40,
+      "direction": "debit",
+      "balance": 213.01,
+      "sourcePage": 3
+    },
+    {
+      "date": "18 Mar 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "credit",
+      "balance": 1213.01,
+      "sourcePage": 3
+    },
+    {
+      "date": "18 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 815.64,
+      "direction": "debit",
+      "balance": 397.37,
+      "sourcePage": 3
+    },
+    {
+      "date": "21 Mar 2026",
+      "narration": "GENERIC: GENERIC GENERIC GENERIC GENERIC x9270 GENERIC 2026",
+      "amount": 305.62,
+      "direction": "debit",
+      "balance": 91.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "21 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 200,
+      "direction": "credit",
+      "balance": 291.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "22 Mar 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 500,
+      "direction": "credit",
+      "balance": 791.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "23 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 592.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "23 Mar 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10500,
+      "direction": "credit",
+      "balance": 11092.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "23 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 1092.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "25 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC tk GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 600,
+      "direction": "credit",
+      "balance": 1692.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "27 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Payment GENERIC Ph",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "credit",
+      "balance": 2692.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "27 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC ko GENERIC tk",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 1692.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "27 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 111,
+      "direction": "credit",
+      "balance": 1803.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "28 Mar 2026",
+      "narration": "UPI/GENERIC SW/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 500,
+      "direction": "debit",
+      "balance": 1303.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "28 Mar 2026",
+      "narration": "UPI/GENERIC SW/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 1103.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "28 Mar 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 232,
+      "direction": "credit",
+      "balance": 1335.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "28 Mar 2026",
+      "narration": "UPI/GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 231,
+      "direction": "debit",
+      "balance": 1104.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "30 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 220,
+      "direction": "debit",
+      "balance": 884.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "30 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 220,
+      "direction": "credit",
+      "balance": 1104.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "30 Mar 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 270,
+      "direction": "debit",
+      "balance": 834.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "31 Mar 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "credit",
+      "balance": 1834.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "31 Mar 2026",
+      "narration": "UPI/GENERIC/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 1645.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "31 Mar 2026",
+      "narration": "Int.Pd:000000:01-01-2026 to 31-03-2026",
+      "amount": 11,
+      "direction": "credit",
+      "balance": 1656.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "01 Apr 2026",
+      "narration": "UPI/GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 20,
+      "direction": "debit",
+      "balance": 1636.75,
+      "sourcePage": 3
+    },
+    {
+      "date": "02 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 197.06,
+      "direction": "debit",
+      "balance": 1439.69,
+      "sourcePage": 3
+    },
+    {
+      "date": "03 Apr 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1600,
+      "direction": "credit",
+      "balance": 3039.69,
+      "sourcePage": 3
+    },
+    {
+      "date": "03 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1780.89,
+      "direction": "debit",
+      "balance": 1258.8,
+      "sourcePage": 3
+    },
+    {
+      "date": "04 Apr 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "credit",
+      "balance": 2258.8,
+      "sourcePage": 3
+    },
+    {
+      "date": "04 Apr 2026",
+      "narration": "UPI/GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 593.63,
+      "direction": "debit",
+      "balance": 1665.17,
+      "sourcePage": 3
+    },
+    {
+      "date": "04 Apr 2026",
+      "narration": "UPI/GENERIC/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 1476.17,
+      "sourcePage": 3
+    },
+    {
+      "date": "05 Apr 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2000,
+      "direction": "credit",
+      "balance": 3476.17,
+      "sourcePage": 3
+    },
+    {
+      "date": "05 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1999,
+      "direction": "debit",
+      "balance": 1477.17,
+      "sourcePage": 4
+    },
+    {
+      "date": "07 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 49,
+      "direction": "debit",
+      "balance": 1428.17,
+      "sourcePage": 4
+    },
+    {
+      "date": "10 Apr 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 8500,
+      "direction": "credit",
+      "balance": 9928.17,
+      "sourcePage": 4
+    },
+    {
+      "date": "10 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 3235.22,
+      "direction": "debit",
+      "balance": 6692.95,
+      "sourcePage": 4
+    },
+    {
+      "date": "11 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Payment GENERIC Ph",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 3,
+      "direction": "credit",
+      "balance": 6695.95,
+      "sourcePage": 4
+    },
+    {
+      "date": "11 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1023.25,
+      "direction": "debit",
+      "balance": 5672.7,
+      "sourcePage": 4
+    },
+    {
+      "date": "14 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 6,
+      "direction": "debit",
+      "balance": 5666.7,
+      "sourcePage": 4
+    },
+    {
+      "date": "15 Apr 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 22",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 4666.7,
+      "sourcePage": 4
+    },
+    {
+      "date": "15 Apr 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 04",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 3666.7,
+      "sourcePage": 4
+    },
+    {
+      "date": "15 Apr 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 28",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 2666.7,
+      "sourcePage": 4
+    },
+    {
+      "date": "15 Apr 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 60",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 1666.7,
+      "sourcePage": 4
+    },
+    {
+      "date": "15 Apr 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 50",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 666.7,
+      "sourcePage": 4
+    },
+    {
+      "date": "15 Apr 2026",
+      "narration": "GENERIC:GENERIC GENERIC GENERIC GENERIC GENERIC GENERIC OF MAR26",
+      "amount": 1.42,
+      "direction": "debit",
+      "balance": 665.28,
+      "sourcePage": 4
+    },
+    {
+      "date": "18 Apr 2026",
+      "narration": "UPI/GENERIC/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 476.28,
+      "sourcePage": 4
+    },
+    {
+      "date": "22 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10,
+      "direction": "debit",
+      "balance": 466.28,
+      "sourcePage": 4
+    },
+    {
+      "date": "23 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 267.28,
+      "sourcePage": 4
+    },
+    {
+      "date": "23 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "credit",
+      "balance": 1267.28,
+      "sourcePage": 4
+    },
+    {
+      "date": "23 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC L/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 863,
+      "direction": "debit",
+      "balance": 404.28,
+      "sourcePage": 4
+    },
+    {
+      "date": "23 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Payment GENERIC Ph",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 171,
+      "direction": "credit",
+      "balance": 575.28,
+      "sourcePage": 4
+    },
+    {
+      "date": "23 Apr 2026",
+      "narration": "UPI/GENERIC SO M/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 172,
+      "direction": "debit",
+      "balance": 403.28,
+      "sourcePage": 4
+    },
+    {
+      "date": "24 Apr 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 11200,
+      "direction": "credit",
+      "balance": 11603.28,
+      "sourcePage": 4
+    },
+    {
+      "date": "24 Apr 2026",
+      "narration": "UPI/GENERIC/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1178.82,
+      "direction": "debit",
+      "balance": 10424.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "24 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 424.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "26 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 60,
+      "direction": "debit",
+      "balance": 364.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "28 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/UPI(GENERIC GENERIC: 29-04- 2026)",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 150,
+      "direction": "credit",
+      "balance": 514.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "29 Apr 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 500,
+      "direction": "credit",
+      "balance": 1014.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "29 Apr 2026",
+      "narration": "UPI/GENERIC/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 825.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "29 Apr 2026",
+      "narration": "UPI/GENERIC/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 636.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "30 Apr 2026",
+      "narration": "GENERIC GENERIC by GENERIC at GENERIC - G.E. GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 4500,
+      "direction": "credit",
+      "balance": 5136.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "30 Apr 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1100,
+      "direction": "debit",
+      "balance": 4036.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "30 Apr 2026",
+      "narration": "Recd:IMPS/000000/GENERIC GENERIC/KKBK/X6004/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 999,
+      "direction": "credit",
+      "balance": 5035.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "03 May 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 100,
+      "direction": "debit",
+      "balance": 4935.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "04 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 80,
+      "direction": "debit",
+      "balance": 4855.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "05 May 2026",
+      "narration": "UPI/Blinkit/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 392,
+      "direction": "debit",
+      "balance": 4463.46,
+      "sourcePage": 4
+    },
+    {
+      "date": "05 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC Payment",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 154,
+      "direction": "debit",
+      "balance": 4309.46,
+      "sourcePage": 5
+    },
+    {
+      "date": "05 May 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 500,
+      "direction": "credit",
+      "balance": 4809.46,
+      "sourcePage": 5
+    },
+    {
+      "date": "06 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 166.96,
+      "direction": "debit",
+      "balance": 4642.5,
+      "sourcePage": 5
+    },
+    {
+      "date": "07 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 94,
+      "direction": "debit",
+      "balance": 4548.5,
+      "sourcePage": 5
+    },
+    {
+      "date": "07 May 2026",
+      "narration": "UPI/GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 141.39,
+      "direction": "debit",
+      "balance": 4407.11,
+      "sourcePage": 5
+    },
+    {
+      "date": "08 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 72,
+      "direction": "debit",
+      "balance": 4335.11,
+      "sourcePage": 5
+    },
+    {
+      "date": "09 May 2026",
+      "narration": "UPI/GENERIC GENERIC S/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1134,
+      "direction": "debit",
+      "balance": 3201.11,
+      "sourcePage": 5
+    },
+    {
+      "date": "09 May 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1200,
+      "direction": "credit",
+      "balance": 4401.11,
+      "sourcePage": 5
+    },
+    {
+      "date": "09 May 2026",
+      "narration": "UPI/GENERIC GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 165,
+      "direction": "debit",
+      "balance": 4236.11,
+      "sourcePage": 5
+    },
+    {
+      "date": "09 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 4036.11,
+      "sourcePage": 5
+    },
+    {
+      "date": "10 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC Payment",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 276.73,
+      "direction": "debit",
+      "balance": 3759.38,
+      "sourcePage": 5
+    },
+    {
+      "date": "13 May 2026",
+      "narration": "Recd:IMPS/000000/MYNTRA DES/KKBK/X9002/KX8ok",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1061,
+      "direction": "credit",
+      "balance": 4820.38,
+      "sourcePage": 5
+    },
+    {
+      "date": "14 May 2026",
+      "narration": "UPI/GENERIC GENERIC /000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1431,
+      "direction": "credit",
+      "balance": 6251.38,
+      "sourcePage": 5
+    },
+    {
+      "date": "14 May 2026",
+      "narration": "UPI/GENERIC/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 19,
+      "direction": "debit",
+      "balance": 6232.38,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 88",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 5232.38,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 94",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 4232.38,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 89",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 3232.38,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 07",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 2232.38,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 94",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 1232.38,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC Payment",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 484.91,
+      "direction": "debit",
+      "balance": 747.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 5000,
+      "direction": "credit",
+      "balance": 5747.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "UPI/GENERIC GENERIC SI/000000/Sent GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 155,
+      "direction": "credit",
+      "balance": 5902.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 150,
+      "direction": "credit",
+      "balance": 6052.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "15 May 2026",
+      "narration": "UPI/GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 90,
+      "direction": "debit",
+      "balance": 5962.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "16 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Payment GENERIC Ph",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 48,
+      "direction": "credit",
+      "balance": 6010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/MR GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 25000,
+      "direction": "credit",
+      "balance": 31010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 25000,
+      "direction": "debit",
+      "balance": 6010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 25000,
+      "direction": "credit",
+      "balance": 31010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 21010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 15000,
+      "direction": "debit",
+      "balance": 6010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 15000,
+      "direction": "credit",
+      "balance": 21010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 15000,
+      "direction": "debit",
+      "balance": 6010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "REV-UPI/GENERIC/000000/Sent using Pa",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 15000,
+      "direction": "credit",
+      "balance": 21010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "MB: SENT TO GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 15000,
+      "direction": "debit",
+      "balance": 6010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 25000,
+      "direction": "credit",
+      "balance": 31010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 25000,
+      "direction": "debit",
+      "balance": 6010.47,
+      "sourcePage": 5
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/GENERIC/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 5821.47,
+      "sourcePage": 6
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 15000,
+      "direction": "credit",
+      "balance": 20821.47,
+      "sourcePage": 6
+    },
+    {
+      "date": "17 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 15000,
+      "direction": "debit",
+      "balance": 5821.47,
+      "sourcePage": 6
+    },
+    {
+      "date": "18 May 2026",
+      "narration": "UPI/Blinkit/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 5632.47,
+      "sourcePage": 6
+    },
+    {
+      "date": "19 May 2026",
+      "narration": "GENERIC:GENERIC GENERIC GENERIC GENERIC GENERIC GENERIC OF APR26",
+      "amount": 0.18,
+      "direction": "debit",
+      "balance": 5632.29,
+      "sourcePage": 6
+    },
+    {
+      "date": "19 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 176.08,
+      "direction": "debit",
+      "balance": 5456.21,
+      "sourcePage": 6
+    },
+    {
+      "date": "20 May 2026",
+      "narration": "UPI/GENERIC GENERIC /000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 990,
+      "direction": "credit",
+      "balance": 6446.21,
+      "sourcePage": 6
+    },
+    {
+      "date": "21 May 2026",
+      "narration": "UPI/GENERIC GENERIC GENERIC/000000/GENERIC6GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 122.16,
+      "direction": "debit",
+      "balance": 6324.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "23 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 6125.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "23 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/GENERIC Payment",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 319,
+      "direction": "debit",
+      "balance": 5806.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "26 May 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "credit",
+      "balance": 15806.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "26 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 5806.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "26 May 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1200,
+      "direction": "debit",
+      "balance": 4606.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "29 May 2026",
+      "narration": "UPI/GENERIC/000000/Payment GENERIC CL1",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2632,
+      "direction": "debit",
+      "balance": 1974.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "30 May 2026",
+      "narration": "UPI/GENERIC/000000/Payment GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1652,
+      "direction": "debit",
+      "balance": 322.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "30 May 2026",
+      "narration": "Recd:IMPS/000000/MYNTRA DES/KKBK/X9002/GENERIC8Z",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2599,
+      "direction": "credit",
+      "balance": 2921.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "31 May 2026",
+      "narration": "UPI/GENERIC GENERIC L/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 853,
+      "direction": "debit",
+      "balance": 2068.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "31 May 2026",
+      "narration": "UPI/GENERIC GENERIC /000000/Sent GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 197,
+      "direction": "credit",
+      "balance": 2265.05,
+      "sourcePage": 6
+    },
+    {
+      "date": "31 May 2026",
+      "narration": "Recd:IMPS/000000/GENERIC GENERIC/KKBK/X6004/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 557.1,
+      "direction": "credit",
+      "balance": 2822.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "02 Jun 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2500,
+      "direction": "credit",
+      "balance": 5322.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "03 Jun 2026",
+      "narration": "UPI/A R GENERIC/000000/GENERIC QR",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 260,
+      "direction": "debit",
+      "balance": 5062.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "05 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 126,
+      "direction": "debit",
+      "balance": 4936.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "06 Jun 2026",
+      "narration": "UPI/Blinkit/000000/Blinkit Payment",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 354,
+      "direction": "debit",
+      "balance": 4582.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "07 Jun 2026",
+      "narration": "UPI/Blinkit/000000/Blinkit Payment",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 293,
+      "direction": "debit",
+      "balance": 4289.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "07 Jun 2026",
+      "narration": "UPI/GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 582,
+      "direction": "debit",
+      "balance": 3707.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "07 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 261,
+      "direction": "debit",
+      "balance": 3446.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "08 Jun 2026",
+      "narration": "UPI/Mr GENERIC /000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 165,
+      "direction": "debit",
+      "balance": 3281.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "08 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 268,
+      "direction": "debit",
+      "balance": 3013.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "08 Jun 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 3100,
+      "direction": "credit",
+      "balance": 6113.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "08 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 3100,
+      "direction": "debit",
+      "balance": 3013.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "08 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2000,
+      "direction": "credit",
+      "balance": 5013.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "11 Jun 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "credit",
+      "balance": 15013.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "12 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/000000/Sent using Payt",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 90,
+      "direction": "debit",
+      "balance": 14923.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "12 Jun 2026",
+      "narration": "UPI/Blinkit/000000/Blinkit Payment(GENERIC GENERIC: 13-06-2026)",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 326,
+      "direction": "debit",
+      "balance": 14597.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "13 Jun 2026",
+      "narration": "UPI/Blinkit/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 326,
+      "direction": "credit",
+      "balance": 14923.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/Blinkit/GENERIC/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 296,
+      "direction": "debit",
+      "balance": 14627.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 5000,
+      "direction": "credit",
+      "balance": 19627.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/GENERIC/KKBK/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 19438.15,
+      "sourcePage": 6
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 400,
+      "direction": "debit",
+      "balance": 19038.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 250,
+      "direction": "debit",
+      "balance": 18788.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 130,
+      "direction": "debit",
+      "balance": 18658.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 120,
+      "direction": "debit",
+      "balance": 18538.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/Sent GENERIC Pa",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 50,
+      "direction": "debit",
+      "balance": 18488.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 60,
+      "direction": "debit",
+      "balance": 18428.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "14 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 18228.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "15 Jun 2026",
+      "narration": "UPI/Blinkit/GENERIC/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 437,
+      "direction": "debit",
+      "balance": 17791.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "15 Jun 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 41",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 16791.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "15 Jun 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 72",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 15791.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "15 Jun 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 51",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 14791.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "15 Jun 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 06",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 13791.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "15 Jun 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 36",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 12791.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "15 Jun 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/UPIIntent",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 351.74,
+      "direction": "debit",
+      "balance": 12439.41,
+      "sourcePage": 7
+    },
+    {
+      "date": "15 Jun 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 351.74,
+      "direction": "credit",
+      "balance": 12791.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "15 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 213,
+      "direction": "debit",
+      "balance": 12578.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "16 Jun 2026",
+      "narration": "UPI/GENERIC/KKBK/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 149,
+      "direction": "debit",
+      "balance": 12429.15,
+      "sourcePage": 7
+    },
+    {
+      "date": "16 Jun 2026",
+      "narration": "GENERIC:GENERIC GENERIC GENERIC GENERIC GENERIC GENERIC OF MAY26",
+      "amount": 2.65,
+      "direction": "debit",
+      "balance": 12426.5,
+      "sourcePage": 7
+    },
+    {
+      "date": "16 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1150,
+      "direction": "debit",
+      "balance": 11276.5,
+      "sourcePage": 7
+    },
+    {
+      "date": "16 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 450,
+      "direction": "debit",
+      "balance": 10826.5,
+      "sourcePage": 7
+    },
+    {
+      "date": "17 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "credit",
+      "balance": 20826.5,
+      "sourcePage": 7
+    },
+    {
+      "date": "17 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC D/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 25,
+      "direction": "debit",
+      "balance": 20801.5,
+      "sourcePage": 7
+    },
+    {
+      "date": "17 Jun 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 448.08,
+      "direction": "debit",
+      "balance": 20353.42,
+      "sourcePage": 7
+    },
+    {
+      "date": "17 Jun 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2500,
+      "direction": "debit",
+      "balance": 17853.42,
+      "sourcePage": 7
+    },
+    {
+      "date": "18 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 12553,
+      "direction": "debit",
+      "balance": 5300.42,
+      "sourcePage": 7
+    },
+    {
+      "date": "18 Jun 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 13000,
+      "direction": "credit",
+      "balance": 18300.42,
+      "sourcePage": 7
+    },
+    {
+      "date": "18 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 8300.42,
+      "sourcePage": 7
+    },
+    {
+      "date": "20 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC RA/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 100,
+      "direction": "debit",
+      "balance": 8200.42,
+      "sourcePage": 7
+    },
+    {
+      "date": "23 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 8001.42,
+      "sourcePage": 7
+    },
+    {
+      "date": "24 Jun 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "credit",
+      "balance": 18001.42,
+      "sourcePage": 7
+    },
+    {
+      "date": "24 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 8001.42,
+      "sourcePage": 7
+    },
+    {
+      "date": "26 Jun 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/P GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 982.4,
+      "direction": "debit",
+      "balance": 7019.02,
+      "sourcePage": 7
+    },
+    {
+      "date": "26 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC/KKBK/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 750,
+      "direction": "debit",
+      "balance": 6269.02,
+      "sourcePage": 7
+    },
+    {
+      "date": "28 Jun 2026",
+      "narration": "UPI/GENERIC/KKBK/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 6080.02,
+      "sourcePage": 7
+    },
+    {
+      "date": "28 Jun 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 38,
+      "direction": "debit",
+      "balance": 6042.02,
+      "sourcePage": 7
+    },
+    {
+      "date": "29 Jun 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 19,
+      "direction": "debit",
+      "balance": 6023.02,
+      "sourcePage": 8
+    },
+    {
+      "date": "29 Jun 2026",
+      "narration": "UPI/GENERIC GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 320,
+      "direction": "debit",
+      "balance": 5703.02,
+      "sourcePage": 8
+    },
+    {
+      "date": "30 Jun 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 3000,
+      "direction": "credit",
+      "balance": 8703.02,
+      "sourcePage": 8
+    },
+    {
+      "date": "30 Jun 2026",
+      "narration": "UPI/GENERIC/KKBK/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2677.82,
+      "direction": "debit",
+      "balance": 6025.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "30 Jun 2026",
+      "narration": "Int.Pd:000000:01-04-2026 to 30-06-2026",
+      "amount": 31,
+      "direction": "credit",
+      "balance": 6056.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "01 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Payment GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 12,
+      "direction": "credit",
+      "balance": 6068.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "01 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/KKBK/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 963,
+      "direction": "credit",
+      "balance": 7031.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "01 Jul 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/P GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 963,
+      "direction": "debit",
+      "balance": 6068.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "02 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2500,
+      "direction": "credit",
+      "balance": 8568.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "02 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2500,
+      "direction": "debit",
+      "balance": 6068.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "02 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/GENERIC GENERIC bd",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2500,
+      "direction": "credit",
+      "balance": 8568.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "02 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/GENERIC GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2500,
+      "direction": "credit",
+      "balance": 11068.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "02 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 2500,
+      "direction": "debit",
+      "balance": 8568.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "05 Jul 2026",
+      "narration": "UPI/GENERIC/KKBK/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 299,
+      "direction": "debit",
+      "balance": 8269.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "05 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 300,
+      "direction": "credit",
+      "balance": 8569.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "08 Jul 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 600,
+      "direction": "debit",
+      "balance": 7969.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "08 Jul 2026",
+      "narration": "UPI/GENERIC/GENERIC/000000/Payment GENERIC",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 6,
+      "direction": "debit",
+      "balance": 7963.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "08 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Payment GENERIC(GENERIC GENERIC: 09-07-2026)",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 14,
+      "direction": "credit",
+      "balance": 7977.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "09 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 278,
+      "direction": "credit",
+      "balance": 8255.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "09 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC/GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 278,
+      "direction": "debit",
+      "balance": 7977.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "09 Jul 2026",
+      "narration": "UPI/GENERIC/KKBK/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 7788.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "11 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC MI/GENERIC/000000/NA",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 500,
+      "direction": "credit",
+      "balance": 8288.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "12 Jul 2026",
+      "narration": "UPI/GENERIC/KKBK/000000/Pay",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 189,
+      "direction": "debit",
+      "balance": 8099.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "13 Jul 2026",
+      "narration": "UPI/GENERIC GENERIC S /GENERIC/000000/Sent using P",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 50,
+      "direction": "debit",
+      "balance": 8049.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "15 Jul 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 79",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 7049.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "15 Jul 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 03",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 6049.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "15 Jul 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 60",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 5049.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "15 Jul 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 68",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 4049.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "15 Jul 2026",
+      "narration": "GENERIC-GENERIC-DR-GENERIC GENERIC GENERIC- 000000 21",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 1000,
+      "direction": "debit",
+      "balance": 3049.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "15 Jul 2026",
+      "narration": "UPI/Mr GENERIC GENERIC/GENERIC/000000/UPI",
+      "referenceNumber": "GENERIC-000000",
+      "amount": 5000,
+      "direction": "credit",
+      "balance": 8049.2,
+      "sourcePage": 8
+    },
+    {
+      "date": "17 Jul 2026",
+      "narration": "GENERIC:GENERIC GENERIC GENERIC GENERIC GENERIC GENERIC OF JUN26",
+      "amount": 3.54,
+      "direction": "debit",
+      "balance": 8045.66,
+      "sourcePage": 8
+    }
+  ]
+}

@@ -16,6 +16,15 @@
 import type { BankDefinition, BankId, BankParser } from './types';
 import { dcbDefinition } from './dcb/definition';
 import { dcbParser } from './dcb/parser';
+import { idfcFirstDefinition } from './idfc_first/definition';
+import { idfcFirstParser } from './idfc_first/parser';
+import { hdfcDefinition } from './hdfc/definition';
+import { hdfcParser } from './hdfc/parser';
+import { standardCharteredDefinition } from './standard_chartered/definition';
+import { standardCharteredParser } from './standard_chartered/parser';
+import { sbiDefinition } from './sbi/definition';
+import { kotakDefinition } from './kotak/definition';
+import { kotakParser } from './kotak/parser';
 
 /** One entry in the registry: identity/config + an optional parser. */
 export interface BankRegistryEntry {
@@ -30,6 +39,17 @@ export interface BankRegistryEntry {
  */
 const REGISTRY: Readonly<Record<BankId, BankRegistryEntry>> = {
   dcb: { definition: dcbDefinition, parser: dcbParser },
+  idfc_first: { definition: idfcFirstDefinition, parser: idfcFirstParser },
+  hdfc: { definition: hdfcDefinition, parser: hdfcParser },
+  standard_chartered: {
+    definition: standardCharteredDefinition,
+    parser: standardCharteredParser,
+  },
+  // SBI: detection + decryption only — no parser yet (Requirement 12). A detected
+  // SBI PDF routes to `unsupported_bank` until a real transaction statement's
+  // structure is available; the system never fabricates SBI transactions.
+  sbi: { definition: sbiDefinition },
+  kotak: { definition: kotakDefinition, parser: kotakParser },
 } as unknown as Readonly<Record<BankId, BankRegistryEntry>>;
 
 /** All registered entries (definitions the detector scores against). */
