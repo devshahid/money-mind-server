@@ -1,46 +1,39 @@
 /**
- * Bank Statement PDF Import — statement controller (Task 2).
+ * Bank Statement PDF Import — statement controller (Task 9).
  *
- * Task 2 implements ONLY the intake & file-validation portion of the parse
- * endpoint: it validates the uploaded PDF and reports the intake outcome using
- * the frozen status/errorCode contract. It does NOT perform bank detection,
- * parsing, normalization, validation, preview, or session/token creation (Task
- * 3+). On a successful intake it returns a minimal, non-sensitive acknowledgement
- * (no transaction data yet).
+ * Two stateless endpoints under /transaction-logs/statement:
+ *   - POST /parse   (multipart: file + optional password + optional bankHint)
+ *   - POST /confirm ({ bankName, transactions })
  *
- * HTTP mapping follows the frozen contract (project statusCode set 200/400):
- *   - ok (intake passed)       → 200
- *   - password_required        → 200 (a normal branch of the flow)
- *   - password_incorrect       → 400 INVALID_PASSWORD
- *   - unsupported_file         → 400 UNSUPPORTED_FILE
- *   - file_too_large           → 400 FILE_TOO_LARGE
- *   - unsupported_scanned      → 400 UNSUPPORTED_SCANNED
- *   - extraction_failed        → 400 EXTRACTION_FAILED
+ * HTTP mapping (frozen contract, project statusCode set 200/400/401/500):
+ *   - preview_ready / confirm ok → 200
+ *   - password_required          → 200 (a normal branch of the flow)
+ *   - every other parse status   → 400 with its errorCode
+ *   - unauthenticated            → 401 (AuthError)
  *
- * SECURITY: the transient password is read from the request body only for the
- * duration of this handler and is never logged, persisted, or echoed.
+ * SECURITY: the transient password is read from the multipart body only for the
+ * duration of the parse handler and is never logged (redacted by the app's
+ * SENSITIVE_BODY_FIELDS), persisted, or echoed.
  */
 
 import { Response } from 'express';
 import asyncHandler from '../../../shared/utils/asyncHandler';
 import ResponseHandler from '../../../shared/utils/responseHandler';
-import { AuthError } from '../../../shared/core/ApiError';
-import { ERROR } from '../../../constant';
+import { AuthError, ClientError } from '../../../shared/core/ApiError';
+import { ERROR, statusCode } from '../../../constant';
 import { CustomRequest } from '../../../shared/middlewares/auth/authHandler';
-import { statusCode } from '../../../constant';
-import { validateAndInspectUpload, UploadedFile } from './pipeline/intake';
+import { StatementIngestionService } from './statement.service';
+import type { BankId } from '../banks/types';
+import type { CanonicalTransaction } from './types/canonical-transaction';
 
 class StatementController extends ResponseHandler {
   /**
-   * POST /transaction-logs/statement/parse (Task 2 portion: intake & validation).
-   *
-   * Multipart: `file` (PDF, provided by multer memory storage), optional
-   * `password` (transient). `req.file` is typed by @types/multer.
+   * POST /transaction-logs/statement/parse — stateless parse → preview.
    */
   parse = asyncHandler(async (req: CustomRequest, res: Response) => {
     if (!req.user?._id) throw new AuthError(ERROR.LOGIN_FIRST);
 
-    const uploaded: UploadedFile | undefined = req.file
+    const file = req.file
       ? {
           buffer: req.file.buffer,
           mimeType: req.file.mimetype,
@@ -48,41 +41,57 @@ class StatementController extends ResponseHandler {
         }
       : undefined;
 
-    // Read the transient password from the body; never log or persist it.
+    // Transient password from the multipart body; never logged or persisted.
     const password: string | undefined =
       typeof req.body?.password === 'string' && req.body.password.length > 0
         ? req.body.password
         : undefined;
 
-    const result = await validateAndInspectUpload(uploaded, password);
+    const bankHint: BankId | undefined =
+      typeof req.body?.bankHint === 'string' ? (req.body.bankHint as BankId) : undefined;
 
-    if (result.ok) {
-      // Task 2 stops at validated bytes. Do NOT return the bytes to the client;
-      // Task 3+ will consume them within the same request when implemented.
-      await this.sendResponse(
-        {
-          status: 'intake_ok',
-          file: {
-            sizeBytes: result.info.sizeBytes,
-            pageCount: result.info.pageCount,
-            encrypted: result.info.encrypted,
-          },
-        },
-        res
-      );
-      return;
+    const service = new StatementIngestionService(req.user._id);
+    const result = await service.parseStatement(file, password, { bankHint });
+
+    // password_required is a normal 200 flow-branch; every other non-success
+    // parse status maps to 400 with its errorCode.
+    const httpStatus =
+      result.status === 'preview_ready' || result.status === 'password_required'
+        ? statusCode.SUCCESS
+        : statusCode.BADREQUEST;
+
+    res.status(httpStatus).json(result);
+  });
+
+  /**
+   * POST /transaction-logs/statement/confirm — persist the reviewed rows via the
+   * existing pipeline (Hash_Dedup makes retries safe).
+   */
+  confirm = asyncHandler(async (req: CustomRequest, res: Response) => {
+    if (!req.user?._id) throw new AuthError(ERROR.LOGIN_FIRST);
+
+    const { bankName, transactions } = req.body as {
+      bankName?: string;
+      transactions?: CanonicalTransaction[];
+    };
+
+    if (!bankName || typeof bankName !== 'string' || bankName.trim().length === 0) {
+      throw new ClientError('bankName is required.');
+    }
+    if (!Array.isArray(transactions) || transactions.length === 0) {
+      throw new ClientError('transactions must be a non-empty array.');
     }
 
-    // Failure outcomes → frozen status/errorCode + HTTP code.
-    // password_required is a normal flow branch (HTTP 200); the rest are 400.
-    const httpStatus =
-      result.status === 'password_required' ? statusCode.SUCCESS : statusCode.BADREQUEST;
+    // Revive transactionDate/valueDate from JSON strings to Date objects.
+    const revived: CanonicalTransaction[] = transactions.map((t) => ({
+      ...t,
+      transactionDate: new Date(t.transactionDate),
+      ...(t.valueDate ? { valueDate: new Date(t.valueDate) } : {}),
+    }));
 
-    res.status(httpStatus).json({
-      status: result.status,
-      errorCode: result.errorCode,
-      message: result.message,
-    });
+    const service = new StatementIngestionService(req.user._id);
+    const result = await service.confirmImport(bankName.trim(), revived);
+    await this.sendResponse(result, res);
   });
 }
 

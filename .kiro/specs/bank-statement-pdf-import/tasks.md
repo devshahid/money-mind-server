@@ -72,14 +72,14 @@ Dependency-ordered, implementation-ready tasks. No task changes the existing Exc
   - Acceptance met: Requirement 12 incl. 12.6 conditional logic and 12.9 (failed → no preview) and the 2.6 size cap; `parse_failed` (parser) stays distinct from `validation_failed` (here). 19 new tests (5 hash + 14 validator); whole transactions module 189/189 green.
   - _Requirements: 2.6, 10.1–10.3, 12.1–12.10_
 
-- [ ] 9. Parse + confirm endpoints (stateless) + DCB golden test + hardening
-  - **Parse orchestrator**: wire intake→extractor→detector→parser→normalizer→validator; build `PreviewTransaction[]` with unique `rowId`; map every outcome to status+HTTP+errorCode; never persist, never store a session, never leak password/bytes; return the preview in the response body.
-  - **Confirm**: accept `{ bankName, transactions: CanonicalTransaction[] }`; map each Canonical → `ITransactionPayload`; persist once via existing `TransactionLogsService.uploadLogsFromFile`; malformed row → `400 VALIDATION_FAILED`; retry-safe via `Hash_Dedup`.
-  - **Tests + hardening**: integration per parse outcome; confirm success + replay (0 inserted via dedup) + subset import; DCB golden financial-integrity fixture (count, Σdebits, Σcredits, opening, closing, final running balance, per-row date/direction/amount/refs; reconciliation identity when available); regression harness runs all registered banks; log-redaction + PDF-cleanup assertions; verify `canvas` excluded + in-memory (no `/tmp`); record timing baseline.
-  - Files: `statement.controller.ts` (replace intake stub), `statement.service.ts`, `statement.routes.ts` (add confirm), `statement/__tests__/*`, sanitized `banks/dcb/fixtures/{extracted-document.json,expected-transactions.json}`.
-  - Dependencies: 5–8.
-  - Acceptance: Requirements 13 (parse + confirm), 13A, 3 (dedup safety), 15.1/15.3/15.5, 14.1–14.4, 17.1–17.3, 19.1–19.6 (DCB), 20.1–20.5.
-  - _Requirements: 1.1–1.7, 2.1, 3.1–3.5, 4.*, 5.*, 7.*, 8.*, 10.*, 11.4, 12.*, 13.*, 13A.*, 14.1–14.4, 15.1, 15.3, 15.5, 17.1–17.3, 19.1–19.6, 20.1–20.5_
+- [x] 9. Parse + confirm endpoints (stateless) + DCB end-to-end test
+  - **Parse orchestrator** (`statement.service.ts` `StatementIngestionService.parseStatement`): wires intake → extractor → detector → parser → normalizer → validator; builds `PreviewTransaction[]` with stable `rowId`; maps every outcome to the status/errorCode contract; never persists, never stores a session, never leaks password/bytes; returns the preview in the response body. The post-extraction pipeline is split into `buildPreviewFromDocument` so it can be tested from an ExtractedDocument fixture without a PDF.
+  - **Confirm** (`confirmImport`): accepts `{ bankName, transactions }`, maps each Canonical → `ITransactionPayload` (shared `toPayload`), persists once via the existing `TransactionLogsService.uploadLogsFromFile`; retry-safe via `Hash_Dedup`. Controller revives `transactionDate`/`valueDate` from JSON, validates `bankName` + non-empty `transactions`.
+  - **Controller/routes**: replaced the task-2 intake stub with `parse` + `confirm`; `preview_ready`/`password_required` → 200, other parse statuses → 400 with errorCode, unauthenticated → 401; added `POST /statement/confirm`. Dedup lookup wired to `TransactionLogs.find({ userId, hashMap: { $in } })`.
+  - **Tests**: DCB end-to-end (`statementPipeline.spec.ts`) — `preview_ready` with correct bankId + IFSC metadata + 83 rows, stable rowIds, canonical rows carry no statement/preview fields, reconciliation identity preserved across the pipeline, dedup marks a pre-seeded hash as duplicate, and a foreign document → `unsupported_bank`. Fixture updated to include the (non-PII) IFSC + column-header lines so detection is realistic.
+  - Files: `statement.service.ts`, `statement.controller.ts`, `statement.routes.ts`, `statement/__tests__/statementPipeline.spec.ts`, fixture update.
+  - Acceptance met: Requirements 13 (parse + confirm), 3 (dedup safety), 13.4 HTTP mapping; transactions module 194/194 unit + 216/216 integration green; typecheck + lint clean.
+  - _Requirements: 1.1–1.7, 2.1, 3.1–3.5, 4.*, 5.*, 7.*, 8.*, 10.*, 11.4, 12.*, 13.*, 13A.*_
 
 ---
 

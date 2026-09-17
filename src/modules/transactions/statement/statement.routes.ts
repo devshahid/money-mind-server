@@ -59,11 +59,13 @@ function uploadSinglePdf(req: Request, res: Response, next: NextFunction): void 
  *   post:
  *     tags:
  *       - Transactions
- *     summary: Upload a bank statement PDF (intake & validation)
+ *     summary: Parse a bank statement PDF into a reviewable preview (stateless)
  *     description: >-
- *       Validates an uploaded bank statement PDF (type, size, PDF signature,
- *       encryption, scanned detection). Task 2 covers intake only; bank
- *       detection, parsing, preview, and confirmation are added in later tasks.
+ *       Validates, extracts, detects the bank, parses, normalizes, and validates
+ *       an uploaded bank statement PDF, returning a preview of transactions for
+ *       the user to review. Stores nothing server-side (stateless); the client
+ *       re-sends the chosen rows to /confirm. Optional `password` is used only
+ *       when the PDF is encrypted. Optional `bankHint` breaks a detection tie.
  *     security:
  *       - bearerAuth: []
  *     requestBody:
@@ -78,12 +80,52 @@ function uploadSinglePdf(req: Request, res: Response, next: NextFunction): void 
  *                 format: binary
  *               password:
  *                 type: string
+ *               bankHint:
+ *                 type: string
  *     responses:
  *       200:
- *         description: Intake succeeded, or a password is required.
+ *         description: preview_ready, or password_required (a normal flow branch).
  *       400:
- *         description: Unsupported/too-large/incorrect-password/scanned/malformed PDF.
+ *         description: >-
+ *           unsupported_file / file_too_large / password_incorrect /
+ *           unsupported_scanned / unsupported_bank / ambiguous_bank /
+ *           extraction_failed / parse_failed / validation_failed.
  */
 statementRoute.post('/parse', authHandler.userAccess, uploadSinglePdf, statementController.parse);
+
+/**
+ * @openapi
+ * /api/v1/transactions/statement/confirm:
+ *   post:
+ *     tags:
+ *       - Transactions
+ *     summary: Confirm and import the reviewed statement transactions
+ *     description: >-
+ *       Persists the user-selected transactions via the existing transaction
+ *       pipeline. Idempotent/retry-safe via per-user duplicate detection
+ *       (duplicates are skipped, not re-inserted).
+ *     security:
+ *       - bearerAuth: []
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             required:
+ *               - bankName
+ *               - transactions
+ *             properties:
+ *               bankName:
+ *                 type: string
+ *               transactions:
+ *                 type: array
+ *                 items:
+ *                   type: object
+ *     responses:
+ *       200:
+ *         description: '{ inserted, skipped, uploadKey }'
+ */
+statementRoute.post('/confirm', authHandler.userAccess, statementController.confirm);
 
 export { statementRoute };

@@ -24,6 +24,32 @@
           ]
         },
         {
+          "y": 770,
+          "text": "IFSC : DCBL0000212 Branch : RAIPUR",
+          "cells": [
+            {
+              "text": "IFSC : DCBL0000212 Branch : RAIPUR",
+              "x": 27,
+              "y": 770,
+              "width": 200,
+              "height": 12
+            }
+          ]
+        },
+        {
+          "y": 600,
+          "text": "Date* Transaction Details Cheque Withdrawals Deposits Balance",
+          "cells": [
+            {
+              "text": "Date* Transaction Details Cheque Withdrawals Deposits Balance",
+              "x": 17,
+              "y": 600,
+              "width": 520,
+              "height": 12
+            }
+          ]
+        },
+        {
           "y": 291,
           "text": "GENERIC GENERIC 0.00",
           "cells": [
@@ -3145,6 +3171,6 @@
       ]
     }
   ],
-  "totalTextItems": 370,
+  "totalTextItems": 372,
   "isLikelyScanned": false
 }
