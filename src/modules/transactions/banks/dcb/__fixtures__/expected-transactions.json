@@ -1,0 +1,679 @@
+{
+  "meta": {
+    "bankId": "dcb",
+    "source": "sanitized from a real DCB statement (feasibility spike); personal identifiers removed, financial values preserved"
+  },
+  "aggregates": {
+    "count": 83,
+    "openingBalance": 0,
+    "closingBalance": 4964.33,
+    "sumDebits": 3504224.07,
+    "sumCredits": 3509188.4
+  },
+  "transactions": [
+    {
+      "date": "31-05-2025",
+      "narration": "F1_API_MORTGAGE_DISB_GENERIC",
+      "amount": 2126258.4,
+      "direction": "credit",
+      "balance": 2126258.4,
+      "sourcePage": 1
+    },
+    {
+      "date": "02-06-2025",
+      "narration": "DD ISSUE GENERIC",
+      "amount": 1102000,
+      "direction": "debit",
+      "balance": 1024258.4,
+      "sourcePage": 1
+    },
+    {
+      "date": "13-06-2025",
+      "narration": "GENERIC-TRF TO CUSTOMER SB AC",
+      "amount": 87000,
+      "direction": "credit",
+      "balance": 1111258.4,
+      "sourcePage": 1
+    },
+    {
+      "date": "13-06-2025",
+      "narration": "GENERIC-TRF TO CUSTOMER SB AC",
+      "amount": 1015000,
+      "direction": "credit",
+      "balance": 2126258.4,
+      "sourcePage": 1
+    },
+    {
+      "date": "13-06-2025",
+      "narration": "GENERIC-TRF FOR DD PREPARE",
+      "amount": 1055137,
+      "direction": "debit",
+      "balance": 1071121.4,
+      "sourcePage": 1
+    },
+    {
+      "date": "18-06-2025",
+      "narration": "DT:17-06-2025 DEBIT CARD FEES",
+      "amount": 199,
+      "direction": "debit",
+      "balance": 1070922.4,
+      "sourcePage": 1
+    },
+    {
+      "date": "18-06-2025",
+      "narration": "CGST FOR DT:17-06-2025 DEBIT CARD",
+      "amount": 17.91,
+      "direction": "debit",
+      "balance": 1070904.49,
+      "sourcePage": 1
+    },
+    {
+      "date": "18-06-2025",
+      "narration": "SGST FOR DT:17-06-2025 DEBIT CARD",
+      "amount": 17.91,
+      "direction": "debit",
+      "balance": 1070886.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "20-06-2025",
+      "narration": "Trf to FD A/C No./****0000/GENERIC GENERIC",
+      "amount": 100000,
+      "direction": "debit",
+      "balance": 970886.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "21-06-2025",
+      "narration": "IMPS:PAY:000000000000/GENERIC Q/GENERIC/GENERIC/udhari",
+      "amount": 28000,
+      "direction": "debit",
+      "balance": 942886.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "21-06-2025",
+      "narration": "IMPS:PAY:000000000000/GENERIC Q/GENERIC/GENERIC/tiwari",
+      "amount": 12500,
+      "direction": "debit",
+      "balance": 930386.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "23-06-2025",
+      "narration": "IMPS:PAY:000000000000/GENERIC Q/GENERIC/GENERIC/kharch",
+      "amount": 50000,
+      "direction": "debit",
+      "balance": 880386.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "24-06-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC GENERIC GENERIC/GENERIC Bank L",
+      "amount": 1111,
+      "direction": "debit",
+      "balance": 879275.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "24-06-2025",
+      "narration": "IMPS:PAY:000000000000/GENERIC Q/GENERIC/GENERIC/self t",
+      "amount": 15000,
+      "direction": "debit",
+      "balance": 864275.58,
+      "sourcePage": 1
+    },
+    {
+      "date": "25-06-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC /GENERIC Bank L",
+      "amount": 1510.4,
+      "direction": "debit",
+      "balance": 862765.18,
+      "sourcePage": 1
+    },
+    {
+      "date": "25-06-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 2000,
+      "direction": "debit",
+      "balance": 860765.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "25-06-2025",
+      "narration": "UPI:PAY:000000000000/M S GENERIC GENERIC /GENERIC Bank",
+      "amount": 20800,
+      "direction": "debit",
+      "balance": 839965.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "26-06-2025",
+      "narration": "IMPS:PAY:000000000000/GENERIC Q/GENERIC/GENERIC/kharch",
+      "amount": 20000,
+      "direction": "debit",
+      "balance": 819965.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "26-06-2025",
+      "narration": "MB NEFT/GENERIC/GENERIC/GENERIC GENERIC/doo",
+      "amount": 50000,
+      "direction": "debit",
+      "balance": 769965.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "27-06-2025",
+      "narration": "UPI:REC:000000000000/GENERIC GENERIC GENERIC/GENERIC Bank L",
+      "amount": 1370,
+      "direction": "credit",
+      "balance": 771335.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "27-06-2025",
+      "narration": "IMPS:PAY:000000000000/GENERIC Q/GENERIC/GENERIC/GENERIC",
+      "amount": 200000,
+      "direction": "debit",
+      "balance": 571335.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "27-06-2025",
+      "narration": "IMPS:PAY:000000000000/GENERIC GENERIC/GENERIC/GENERIC/plywoo",
+      "amount": 50000,
+      "direction": "debit",
+      "balance": 521335.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "27-06-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC AND/Bank of GENERIC",
+      "amount": 25000,
+      "direction": "debit",
+      "balance": 496335.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "27-06-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC Bank",
+      "amount": 70000,
+      "direction": "debit",
+      "balance": 426335.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "30-06-2025",
+      "narration": "UPI:PAY:000000000000/M S GENERIC GENERIC /GENERIC Bank",
+      "amount": 5480,
+      "direction": "debit",
+      "balance": 420855.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "30-06-2025",
+      "narration": "SB Int.****0000:Pd:31-05-2025 to 30-06-2025",
+      "amount": 3065,
+      "direction": "credit",
+      "balance": 423920.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "02-07-2025",
+      "narration": "IMPS:PAY:000000000000/GENERIC GENERIC/GENERIC/GENERIC/GENERIC",
+      "amount": 38683,
+      "direction": "debit",
+      "balance": 385237.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "02-07-2025",
+      "narration": "IMPS:PAY:000000000000/GENERIC GENERIC/GENERIC/GENERIC/GENERIC",
+      "amount": 8950,
+      "direction": "debit",
+      "balance": 376287.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "04-07-2025",
+      "narration": "GENERIC",
+      "amount": 25374,
+      "direction": "debit",
+      "balance": 350913.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "11-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /Bank of GENERIC",
+      "amount": 30000,
+      "direction": "debit",
+      "balance": 320913.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "15-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 15000,
+      "direction": "debit",
+      "balance": 305913.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "16-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC Bank L",
+      "amount": 10550,
+      "direction": "debit",
+      "balance": 295363.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "16-07-2025",
+      "narration": "IMPS:PAY:000000000000/MB GENERIC GENERIC/GENERIC/GENERIC/GENERIC",
+      "amount": 40350,
+      "direction": "debit",
+      "balance": 255013.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "17-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC 811 S/GENERIC GENERIC",
+      "amount": 20000,
+      "direction": "debit",
+      "balance": 235013.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "17-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 225013.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "17-07-2025",
+      "narration": "IMPS:PAY:000000000000/MB GENERIC/GENERIC/GENERIC/self t",
+      "amount": 100000,
+      "direction": "debit",
+      "balance": 125013.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "17-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC AND GENERIC /GENERIC Bank L",
+      "amount": 4750,
+      "direction": "debit",
+      "balance": 120263.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "17-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC 811 S/GENERIC GENERIC",
+      "amount": 4800,
+      "direction": "debit",
+      "balance": 115463.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "17-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC B",
+      "amount": 20898,
+      "direction": "debit",
+      "balance": 94565.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "17-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 20000,
+      "direction": "debit",
+      "balance": 74565.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "17-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 2000,
+      "direction": "debit",
+      "balance": 72565.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "18-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 62565.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "18-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC AND GENERIC /GENERIC Bank L",
+      "amount": 912,
+      "direction": "debit",
+      "balance": 61653.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "18-07-2025",
+      "narration": "UPI:PAY:000000000000/N S GENERIC /GENERIC Bank L",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 61453.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "18-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 51453.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "19-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 15000,
+      "direction": "debit",
+      "balance": 36453.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "19-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 8000,
+      "direction": "debit",
+      "balance": 28453.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "19-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC Bank",
+      "amount": 4000,
+      "direction": "debit",
+      "balance": 24453.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "20-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC Bank",
+      "amount": 2500,
+      "direction": "debit",
+      "balance": 21953.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "20-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 19000,
+      "direction": "debit",
+      "balance": 2953.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "20-07-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC GENERIC /GENERIC BANK",
+      "amount": 10,
+      "direction": "debit",
+      "balance": 2943.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "04-08-2025",
+      "narration": "UPI:REC:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 23000,
+      "direction": "credit",
+      "balance": 25943.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "04-08-2025",
+      "narration": "GENERIC",
+      "amount": 22688,
+      "direction": "debit",
+      "balance": 3255.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-09-2025",
+      "narration": "UPI:REC:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 22700,
+      "direction": "credit",
+      "balance": 25955.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "04-09-2025",
+      "narration": "GENERIC",
+      "amount": 22688,
+      "direction": "debit",
+      "balance": 3267.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "30-09-2025",
+      "narration": "SB Int.****0000:Pd:01-07-2025 to 30-09-2025",
+      "amount": 348,
+      "direction": "credit",
+      "balance": 3615.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "03-10-2025",
+      "narration": "UPI:REC:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 25000,
+      "direction": "credit",
+      "balance": 28615.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "04-10-2025",
+      "narration": "GENERIC",
+      "amount": 22688,
+      "direction": "debit",
+      "balance": 5927.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "10-10-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 5900,
+      "direction": "debit",
+      "balance": 27.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "15-10-2025",
+      "narration": "FD ****0000:Mat dt20-06-2030:GENERIC GENERIC",
+      "amount": 101354,
+      "direction": "credit",
+      "balance": 101381.18,
+      "sourcePage": 2
+    },
+    {
+      "date": "16-10-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC /GENERIC BANK",
+      "amount": 246.69,
+      "direction": "debit",
+      "balance": 101134.49,
+      "sourcePage": 2
+    },
+    {
+      "date": "16-10-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC /GENERIC BANK",
+      "amount": 252.1,
+      "direction": "debit",
+      "balance": 100882.39,
+      "sourcePage": 2
+    },
+    {
+      "date": "16-10-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC GENERIC /GENERIC Bank L",
+      "amount": 560,
+      "direction": "debit",
+      "balance": 100322.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "17-10-2025",
+      "narration": "UPI:PAY:000000000000/N S GENERIC /GENERIC Bank L",
+      "amount": 200,
+      "direction": "debit",
+      "balance": 100122.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "19-10-2025",
+      "narration": "IMPS:PAY:000000000000/MB GENERIC/GENERIC/GENERIC/testin",
+      "amount": 1,
+      "direction": "debit",
+      "balance": 100121.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "22-10-2025",
+      "narration": "IMPS:PAY:000000000000/MB GENERIC/GENERIC/GENERIC/GENERIC R",
+      "amount": 50000,
+      "direction": "debit",
+      "balance": 50121.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "27-10-2025",
+      "narration": "UPI:PAY:000000000000/000000000000 /GENERIC Bank",
+      "amount": 10200,
+      "direction": "debit",
+      "balance": 39921.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "31-10-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC. GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 2800,
+      "direction": "debit",
+      "balance": 37121.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "04-11-2025",
+      "narration": "UPI:PAY:000000000000/GENERIC GENERIC /GENERIC BANK",
+      "amount": 10000,
+      "direction": "debit",
+      "balance": 27121.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "04-11-2025",
+      "narration": "UPI:REC:000000000000/GENERIC GENERIC /GENERIC BANK",
+      "amount": 10000,
+      "direction": "credit",
+      "balance": 37121.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "04-11-2025",
+      "narration": "GENERIC",
+      "amount": 22688,
+      "direction": "debit",
+      "balance": 14433.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "03-12-2025",
+      "narration": "UPI:REC:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 25000,
+      "direction": "credit",
+      "balance": 39433.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "04-12-2025",
+      "narration": "GENERIC",
+      "amount": 22688,
+      "direction": "debit",
+      "balance": 16745.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "31-12-2025",
+      "narration": "SB Int.****0000:Pd:01-10-2025 to 31-12-2025",
+      "amount": 93,
+      "direction": "credit",
+      "balance": 16838.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "03-01-2026",
+      "narration": "UPI:REC:000000000000/GENERIC GENERIC /GENERIC C",
+      "amount": 23000,
+      "direction": "credit",
+      "balance": 39838.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "04-01-2026",
+      "narration": "GENERIC",
+      "amount": 22688,
+      "direction": "debit",
+      "balance": 17150.39,
+      "sourcePage": 3
+    },
+    {
+      "date": "01-02-2026",
+      "narration": "POS GENERIC/000000000000/18:44:02/4903 GENERIC /aipura",
+      "amount": 5810.06,
+      "direction": "debit",
+      "balance": 11340.33,
+      "sourcePage": 3
+    },
+    {
+      "date": "03-02-2026",
+      "narration": "UPI:REC:000000000000/GENERIC GENERIC /GENERIC GENERIC",
+      "amount": 23000,
+      "direction": "credit",
+      "balance": 34340.33,
+      "sourcePage": 3
+    },
+    {
+      "date": "04-02-2026",
+      "narration": "GENERIC",
+      "amount": 22688,
+      "direction": "debit",
+      "balance": 11652.33,
+      "sourcePage": 3
+    },
+    {
+      "date": "20-02-2026",
+      "narration": "GENERIC ATM 000000000000/000000000000/20:10:01/GENERIC",
+      "amount": 5000,
+      "direction": "debit",
+      "balance": 6652.33,
+      "sourcePage": 3
+    },
+    {
+      "date": "01-03-2026",
+      "narration": "UPI:REC:000000000000/GENERIC GENERIC GENERIC /GENERIC C",
+      "amount": 23000,
+      "direction": "credit",
+      "balance": 29652.33,
+      "sourcePage": 3
+    },
+    {
+      "date": "03-03-2026",
+      "narration": "GENERIC ATM 000000000000/000000000000/21:49:45/GENERIC",
+      "amount": 2000,
+      "direction": "debit",
+      "balance": 27652.33,
+      "sourcePage": 3
+    },
+    {
+      "date": "04-03-2026",
+      "narration": "GENERIC",
+      "amount": 22688,
+      "direction": "debit",
+      "balance": 4964.33,
+      "sourcePage": 3
+    }
+  ]
+}

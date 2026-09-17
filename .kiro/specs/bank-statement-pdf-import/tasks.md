@@ -49,13 +49,12 @@ Dependency-ordered, implementation-ready tasks. No task changes the existing Exc
   - Acceptance met: parsers do not detect (detector scores definitions); adding a bank = definition + parser + fixtures + registration; DCB detected, unknown → `unsupported_bank`, two-close → `ambiguous_bank`. 8 tests pass.
   - _Requirements: 8.1–8.7, 9.1–9.3_
 
-- [ ] 6. DCB parser (first bank; leading-date boundary)
-  - `banks/dcb/parser.ts`: coordinate column mapping (Date, narration, Withdrawals, Deposits, Balance); leading-date boundary; continuation-line merge; exclude repeated header + opening balance + footer. DCB logic stays inside this parser only.
-  - Files: `banks/dcb/parser.ts`, `banks/dcb/fixtures/`.
-  - Dependencies: 5.
-  - Acceptance: DD-MM-YYYY dates; outputs `RawTransactionRow[]`; no PDF/DB access; no DCB leakage into extractor/canonical/API/validator.
-  - Tests: golden financial-integrity fixture (task 9).
-  - _Requirements: 9.2, 9.4, 11.1_
+- [x] 6. DCB parser (first bank; leading-date boundary)
+  - `banks/dcb/parser.ts`: coordinate column mapping by cell RIGHT edge (amounts are right-aligned) — withdrawal/deposit/balance x-bands; leading `DD-MM-YYYY` row boundary (which also excludes the repeated header, opening-balance, and footer lines); balance = rightmost money cell; direction from which band the non-balance amount falls in. DCB logic stays inside this parser only; registered in the registry with its definition.
+  - Files: `banks/dcb/parser.ts`, `banks/dcb/__fixtures__/{extracted-document.json,expected-transactions.json}`, `statement/__tests__/dcbParser.spec.ts`.
+  - Acceptance met: DD-MM-YYYY dates; outputs `RawTransactionRow[]`; consumes only the ExtractedDocument (no PDF/DB access); no DCB leakage into extractor/canonical/API/validator.
+  - Golden test (financial integrity): 83 txns, per-row date/direction/amount/balance/page, Σdebits/Σcredits, and reconciliation identity `0 + credits − debits = 4,964.33`. Expected values were cross-checked INDEPENDENTLY of the parser via balance deltas (0/83 direction mismatches). Fixture sanitized: names→GENERIC, refs/account tails masked; no real identifiers committed. 6 tests pass.
+  - _Requirements: 9.2, 9.4, 11.1, 19.2, 19.6_
 
 - [ ] 7. Transaction normalizer (Raw → Canonical) + StatementMetadata assembly
   - `normalizer/toCanonical.ts`: raw rows → CanonicalTransaction (mandatory always; optional when present; mode inference); assemble StatementMetadata (masked account, IFSC, period, opening/closing when available).

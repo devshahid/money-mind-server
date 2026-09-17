@@ -15,6 +15,7 @@
 
 import type { BankDefinition, BankId, BankParser } from './types';
 import { dcbDefinition } from './dcb/definition';
+import { dcbParser } from './dcb/parser';
 
 /** One entry in the registry: identity/config + an optional parser. */
 export interface BankRegistryEntry {
@@ -28,7 +29,7 @@ export interface BankRegistryEntry {
  * parser when ready). DCB is the first registered bank (Task 5/6).
  */
 const REGISTRY: Readonly<Record<BankId, BankRegistryEntry>> = {
-  dcb: { definition: dcbDefinition },
+  dcb: { definition: dcbDefinition, parser: dcbParser },
 } as unknown as Readonly<Record<BankId, BankRegistryEntry>>;
 
 /** All registered entries (definitions the detector scores against). */
