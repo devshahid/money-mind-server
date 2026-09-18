@@ -519,6 +519,30 @@ describe('TransactionLogsService (Unit Tests)', () => {
     });
   });
 
+  describe('getDistinctBankNames', () => {
+    it('returns the user distinct bank names, trimmed of blanks and sorted', async () => {
+      (TransactionLogs.distinct as jest.Mock).mockResolvedValue([
+        'HDFC Bank',
+        'IDFC FIRST Bank',
+        '',
+        '   ',
+        'DCB Bank',
+      ]);
+
+      const result = await service.getDistinctBankNames();
+
+      expect(TransactionLogs.distinct).toHaveBeenCalledWith('bankName', { userId: mockUserId });
+      // blanks removed, sorted alphabetically
+      expect(result).toEqual(['DCB Bank', 'HDFC Bank', 'IDFC FIRST Bank']);
+    });
+
+    it('returns an empty array when the user has no transactions', async () => {
+      (TransactionLogs.distinct as jest.Mock).mockResolvedValue([]);
+      const result = await service.getDistinctBankNames();
+      expect(result).toEqual([]);
+    });
+  });
+
   describe('deleteAllTransactionsService', () => {
     it('should delete all transactions, categories, and labels', async () => {
       (Category.deleteMany as jest.Mock).mockResolvedValue({ deletedCount: 5 });

@@ -257,6 +257,19 @@ Because the release is stateless, the client controls selection by choosing whic
 4. THE backend SHALL NOT commit, upload to durable storage, or otherwise retain the statement PDF at any point.
 5. IF original-PDF retention is ever introduced, THEN it SHALL be a separate, documented requirement (purpose, encryption at rest, user-scoped access, retention period, deletion policy); absent that, the PDF SHALL NOT be retained.
 
+### Requirement 14A: Distinct Bank Names Endpoint (bank-selector support)
+
+**User Story:** As a user, I want to pick a consistent bank name when importing, so that my transactions are not fragmented across spelling variants ("IDFC" vs "Idfc First Bank").
+
+Bank identity is stored today as a free-text `bankName` string on `TransactionLogs` (no `bankId` column; a `bankId` migration is a documented future item, not this release). To keep names consistent WITHOUT a migration, the client offers a controlled bank selector whose options are the union of the canonical supported-bank display names and the names the user already has. This requirement provides the latter.
+
+#### Acceptance Criteria
+
+1. THE backend SHALL expose an authenticated `GET /transaction-logs/bank-names` that returns the distinct, non-empty `bankName` values across the requesting user's transactions, sorted.
+2. THE endpoint SHALL be read-only, user-scoped, and SHALL NOT modify any data or schema.
+3. WHEN the user has no transactions, THE endpoint SHALL return an empty array (the client still offers the canonical supported-bank names).
+4. THE client SHALL union this list with the canonical supported-bank display names to populate its bank selector; for PDF import the detected bank's canonical display name SHALL be pre-selected.
+
 ### Requirement 15: Existing Transaction Model and Excel Untouched in Initial Release
 
 **User Story:** As an existing user, I want my current Excel import and data model unchanged, so that this feature introduces no regression.

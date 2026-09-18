@@ -93,6 +93,13 @@ class TransactionLogsController extends ResponseHandler {
     await this.sendResponse(response, res);
   });
 
+  listBankNames = asyncHandler(async (req: CustomRequest, res: Response) => {
+    if (!req.user?._id) throw new CustomError('Please login first!!');
+    const transactionLogsService = new TransactionLogsService(req.user?._id);
+    const response = await transactionLogsService.getDistinctBankNames();
+    await this.sendResponse(response, res);
+  });
+
   deleteAllTransactions = asyncHandler(async (req: CustomRequest, res: Response) => {
     if (!req.user?._id) throw new CustomError('Please login first!!');
     const transactionLogsService = new TransactionLogsService(req.user?._id);

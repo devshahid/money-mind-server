@@ -344,6 +344,19 @@ class TransactionLogsService {
     return categories;
   }
 
+  /**
+   * Distinct bank names the user already has on their transactions. Used by the
+   * client's bank selector (PDF import) so the user picks a consistent name
+   * rather than free-typing (avoids "IDFC" vs "Idfc First Bank" duplication).
+   * Read-only; empty/blank names are filtered out.
+   */
+  async getDistinctBankNames(): Promise<string[]> {
+    const names: string[] = await TransactionLogs.distinct('bankName', { userId: this.userId });
+    return names
+      .filter((name): name is string => typeof name === 'string' && name.trim().length > 0)
+      .sort((a, b) => a.localeCompare(b));
+  }
+
   async deleteAllTransactionsService() {
     await Category.deleteMany({ createdBy: this.userId });
     await Labels.deleteMany({ createdBy: this.userId });

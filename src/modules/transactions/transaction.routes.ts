@@ -224,6 +224,29 @@ transactionLogsRoute.get(
 
 /**
  * @openapi
+ * /api/v1/transactions/bank-names:
+ *   get:
+ *     tags:
+ *       - Transactions
+ *     summary: Get the distinct bank names the user already has
+ *     description: >-
+ *       Returns the distinct, non-empty `bankName` values across the user's
+ *       transactions. Used by the client bank selector so bank names stay
+ *       consistent (avoids free-text duplication like "IDFC" vs "Idfc First Bank").
+ *     security:
+ *       - bearerAuth: []
+ *     responses:
+ *       200:
+ *         description: Sorted list of distinct bank names.
+ */
+transactionLogsRoute.get(
+  '/bank-names',
+  authHandler.userAccess,
+  transactionLogsController.listBankNames
+);
+
+/**
+ * @openapi
  * /api/v1/transactions/delete-all-transactions:
  *   delete:
  *     tags:
