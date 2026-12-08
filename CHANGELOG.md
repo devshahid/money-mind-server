@@ -1,3 +1,9 @@
+## [4.2.1](https://github.com/devshahid/money-mind-server/compare/v4.2.0...v4.2.1) (2026-12-08)
+
+### Bug Fixes
+
+- **deploy:** package PDF.js as a runtime dependency ([9ae4d6d](https://github.com/devshahid/money-mind-server/commit/9ae4d6d7f7f4c4f273315fd6cf87b637fce0e34a))
+
 ## [4.2.0](https://github.com/devshahid/money-mind-server/compare/v4.1.0...v4.2.0) (2026-12-08)
 
 ### Features
