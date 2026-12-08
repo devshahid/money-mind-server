@@ -1,3 +1,23 @@
+## [4.2.0](https://github.com/devshahid/money-mind-server/compare/v4.1.0...v4.2.0) (2026-12-08)
+
+### Features
+
+- **statement:** add bank detection engine + registry + DCB definition (task 5) ([be276a1](https://github.com/devshahid/money-mind-server/commit/be276a1bff498659d9ab7597918c2451b7888c7f))
+- **statement:** add DCB parser + golden financial-integrity test ([89f6258](https://github.com/devshahid/money-mind-server/commit/89f6258c9d1c3ef94a75101afa4e2f55101a291d))
+- **statement:** add generic coordinate-aware PDF extractor (tasks 3-4) ([64c04eb](https://github.com/devshahid/money-mind-server/commit/64c04ebae560dc3ff98444d7d01f878e4d320f57))
+- **statement:** add IDFC/HDFC/Standard Chartered/Kotak parsers + SBI detection (task 10) ([5810c42](https://github.com/devshahid/money-mind-server/commit/5810c42dee2ef99893350e64ed55c332a842dfa4))
+- **statement:** add PDF import contracts ([db47dc5](https://github.com/devshahid/money-mind-server/commit/db47dc5d10e886c40f95927882c8cfa4a31bb372))
+- **statement:** add PDF intake and validation ([47778b2](https://github.com/devshahid/money-mind-server/commit/47778b239fedcf79de1137e3d53c1853854f8023))
+- **statement:** add Raw→Canonical normalizer + StatementMetadata assembly ([5edde6a](https://github.com/devshahid/money-mind-server/commit/5edde6a313c32d4b0ae4cf5b589ebe2281d634d3))
+- **statement:** add transaction validator + shared dedup hash + payload mapper ([0b97520](https://github.com/devshahid/money-mind-server/commit/0b975205db4253cf33bb2a2d1686a30e16accd40))
+- **statement:** wire stateless parse + confirm endpoints end-to-end ([79323b9](https://github.com/devshahid/money-mind-server/commit/79323b97e7fdedc11cdd0b999136d653b0e31a85))
+- **transactions:** add GET /transaction-logs/bank-names (distinct bank names) ([b5a5136](https://github.com/devshahid/money-mind-server/commit/b5a5136cd823af3729313b307806df8d4b7b3adb))
+
+### Bug Fixes
+
+- **statement:** guard balance reconciliation ([45af6cd](https://github.com/devshahid/money-mind-server/commit/45af6cd0631810f40ec64296584d0da623826114))
+- **statement:** handle negative balances and report validation failures ([#24](https://github.com/devshahid/money-mind-server/issues/24)) ([92347ee](https://github.com/devshahid/money-mind-server/commit/92347eea1aa39abeebd561ae67e51304ce6012fd))
+
 ## [4.1.0](https://github.com/devshahid/money-mind-server/compare/v4.0.2...v4.1.0) (2026-09-08)
 
 ### Features
