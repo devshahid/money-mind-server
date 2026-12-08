@@ -31,6 +31,8 @@ build:
     target: node20
     external:
       - '@aws-sdk/*'
+      # PDF.js loads its worker and standard fonts at runtime.
+      - pdfjs-dist
 
 functions:
   management-api:
