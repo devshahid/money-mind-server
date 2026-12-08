@@ -203,6 +203,58 @@ describe('Task 7 — Statement_Metadata assembly', () => {
     expect(meta.file.pageCount).toBe(2);
   });
 
+  it('does not read amounts from the next line of a multi-column balance header', () => {
+    const doc: ExtractedDocument = {
+      pages: [
+        {
+          pageNumber: 1,
+          lines: [
+            headerLine('Opening Balance Total Debit Total Credit Closing Balance', 800),
+            headerLine('100.00 20.00 0.00 80.00', 780),
+          ],
+        },
+      ],
+      totalTextItems: 2,
+      isLikelyScanned: false,
+    };
+
+    const meta = assembleStatementMetadata({
+      bankId: 'dcb',
+      document: doc,
+      sizeBytes: 100,
+      parserVersion: 'dcb@1',
+    });
+
+    expect(meta).not.toHaveProperty('openingBalance');
+    expect(meta).not.toHaveProperty('closingBalance');
+  });
+
+  it('extracts balances when amounts follow their labels on the same line', () => {
+    const doc: ExtractedDocument = {
+      pages: [
+        {
+          pageNumber: 1,
+          lines: [
+            headerLine('Opening Balance: 100.00', 800),
+            headerLine('Closing Balance: 120.00', 780),
+          ],
+        },
+      ],
+      totalTextItems: 2,
+      isLikelyScanned: false,
+    };
+
+    const meta = assembleStatementMetadata({
+      bankId: 'dcb',
+      document: doc,
+      sizeBytes: 100,
+      parserVersion: 'dcb@1',
+    });
+
+    expect(meta.openingBalance).toBe(100);
+    expect(meta.closingBalance).toBe(120);
+  });
+
   it('never carries a full (unmasked) account number field', () => {
     const meta = assembleStatementMetadata({
       bankId: 'dcb',

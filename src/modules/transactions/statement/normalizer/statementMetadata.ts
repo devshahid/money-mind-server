@@ -101,8 +101,19 @@ export const assembleStatementMetadata = (input: StatementMetadataInput): Statem
     /Statement\s*Period\s*[:#]?\s*[0-9]{2}[-/][0-9]{2}[-/][0-9]{2,4}\s*(?:To|-|–|—)\s*([0-9]{2}[-/][0-9]{2}[-/][0-9]{2,4})/i,
   ]);
 
-  const openingRaw = firstMatch(text, [/Opening\s*Balance\s*[:#]?\s*([0-9][0-9,]*\.[0-9]{2})/i]);
-  const closingRaw = firstMatch(text, [/Closing\s*Balance\s*[:#]?\s*([0-9][0-9,]*\.[0-9]{2})/i]);
+  // Require the amount on the SAME line, immediately after the label. Using
+  // `[^\S\n]*` (same-line whitespace, not newlines) prevents a bare multi-column
+  // header like "Opening Balance Total Debit Total Credit Closing Balance"
+  // from matching the value on a following line (which would mis-read the
+  // closing balance as the opening value). `[^\S\n]+` after the label ensures
+  // "Opening Balance" is not immediately followed by another word ("Total"),
+  // so a header row is not treated as a labelled value.
+  const openingRaw = firstMatch(text, [
+    /Opening[^\S\n]+Balance[^\S\n]*[:#]?[^\S\n]*([0-9][0-9,]*\.[0-9]{2})/i,
+  ]);
+  const closingRaw = firstMatch(text, [
+    /Closing[^\S\n]+Balance[^\S\n]*[:#]?[^\S\n]*([0-9][0-9,]*\.[0-9]{2})/i,
+  ]);
 
   const metadata: StatementMetadata = {
     bankId,

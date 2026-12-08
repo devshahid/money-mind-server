@@ -103,27 +103,41 @@ export const reconcile = (
   }
 
   // Whole-statement identity: opening + Σcredits − Σdebits ≈ closing.
+  //
+  // AUTHORITY: the per-row running-balance chain is the trustworthy source. The
+  // statement-level opening/closing are scraped from header text and can be
+  // mis-read (e.g. a multi-column "Opening Balance ... Closing Balance" header
+  // where the closing value is not adjacent to its label). Therefore:
+  //  - When running balances are available AND fully reconcile, a mismatch with
+  //    the scraped statement totals is at most a WARNING (never a hard fail) —
+  //    we trust the internally-consistent chain over a header regex.
+  //  - When running balances are NOT available, the statement-totals identity is
+  //    the only check we have, so a mismatch is a hard failure as before.
+  let statementTotalsMismatch = false;
   if (hasOpenClose) {
     const net = transactions.reduce((s, t) => s + signed(t), 0);
     const derivedClosing = (balances.openingBalance as number) + net;
     const diff = Math.abs(derivedClosing - (balances.closingBalance as number));
     if (diff > tolerance) {
+      statementTotalsMismatch = true;
       reasons.push('statement_totals_do_not_reconcile');
-      if (diff > tolerance * largeBreakMultiple) hasLargeBreak = true;
+      // Only escalate to a large/hard break when we have no per-row chain to
+      // trust instead.
+      if (!hasRunningBalances && diff > tolerance * largeBreakMultiple) hasLargeBreak = true;
     }
   }
 
   const breakCount = brokenRowIndexes.length;
+  // A statement-totals mismatch is hard ONLY when there is no reconciling
+  // per-row chain to fall back on.
+  const statementTotalsHardFail =
+    statementTotalsMismatch && !(hasRunningBalances && breakCount === 0);
 
   // Decide severity.
   let severity: ReconciliationSeverity = 'none';
-  if (
-    hasLargeBreak ||
-    breakCount > maxIsolatedBreaks ||
-    reasons.includes('statement_totals_do_not_reconcile')
-  ) {
+  if (hasLargeBreak || breakCount > maxIsolatedBreaks || statementTotalsHardFail) {
     severity = 'hard';
-  } else if (breakCount > 0) {
+  } else if (breakCount > 0 || statementTotalsMismatch) {
     severity = 'warning';
   }
 

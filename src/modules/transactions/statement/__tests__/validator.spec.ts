@@ -59,8 +59,25 @@ describe('Task 8 — reconciliation', () => {
     expect(r.severity).toBe('hard');
   });
 
-  it('hard-fails when opening + net does not equal closing', () => {
+  it('treats a statement-totals mismatch as a WARNING when the per-row chain reconciles', () => {
+    // The scraped opening/closing disagree with the chain, but the per-row
+    // running balances are internally consistent — the chain is authoritative,
+    // so this is a warning, not a hard fail (guards against a mis-scraped header
+    // balance, e.g. IDFC's multi-column "Opening ... Closing Balance" header).
     const r = reconcile(cleanChain(), { openingBalance: 1000, closingBalance: 9999 });
+    expect(r.available).toBe(true);
+    expect(r.severity).toBe('warning');
+    expect(r.reasons).toContain('statement_totals_do_not_reconcile');
+  });
+
+  it('hard-fails on a statement-totals mismatch when there are NO running balances to trust', () => {
+    // No per-row running balances → the opening/closing identity is the only
+    // check, so a mismatch is a hard failure.
+    const noBalances = [
+      txn({ direction: 'debit', amount: 100, narration: 'a' }),
+      txn({ direction: 'credit', amount: 50, narration: 'b' }),
+    ];
+    const r = reconcile(noBalances, { openingBalance: 1000, closingBalance: 9999 });
     expect(r.severity).toBe('hard');
     expect(r.reasons).toContain('statement_totals_do_not_reconcile');
   });
