@@ -32,6 +32,7 @@ import type { BankId } from '../banks/types';
 import type { CanonicalTransaction } from './types/canonical-transaction';
 import type { ExtractedDocument } from './types/extracted-document';
 import type { StatementConfirmResult } from './types/api.contract';
+import type { ValidationReport } from './types/validation-report';
 import { TransactionLogsService } from '../transaction.service';
 import { TransactionLogs } from '../models/transaction-logs.model';
 import { createTransactionHash } from '../utils/hashMap';
@@ -54,13 +55,17 @@ const STATUS_ERROR_CODE: ParseStatusErrorCodeMap = {
 const parseError = (
   status: StatementParseErrorStatus,
   message: string,
-  extra?: { candidates?: Array<{ bankId: BankId; confidence: number }> }
+  extra?: {
+    candidates?: Array<{ bankId: BankId; confidence: number }>;
+    validationReport?: ValidationReport;
+  }
 ): StatementParseResult =>
   ({
     status,
     errorCode: STATUS_ERROR_CODE[status],
     message,
     ...(extra?.candidates ? { candidates: extra.candidates } : {}),
+    ...(extra?.validationReport ? { validationReport: extra.validationReport } : {}),
   }) as StatementParseResult;
 
 /** Options for a single parse operation. */
@@ -184,7 +189,9 @@ export class StatementIngestionService {
     });
 
     if (validation.classification === 'failed' || !validation.previewTransactions) {
-      return parseError('validation_failed', 'The statement could not be validated.');
+      return parseError('validation_failed', 'The statement could not be validated.', {
+        validationReport: validation.report,
+      });
     }
 
     return {

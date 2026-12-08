@@ -59,7 +59,7 @@ const MONTHS: Record<string, number> = {
 
 /** A `Mmm DD` date token (e.g. "Feb 02"). */
 const SC_DATE = /^([A-Za-z]{3})\s+(\d{1,2})$/;
-const MONEY_TOKEN = /^\d{1,3}(?:,\d{2,3})*\.\d{2}$/;
+const MONEY_TOKEN = /^-?\d{1,3}(?:,\d{2,3})*\.\d{2}$/;
 
 const rightEdge = (c: ExtractedTextCell): number => c.x + c.width;
 const cleanMoney = (raw: string): string => raw.replace(/,/g, '').trim();

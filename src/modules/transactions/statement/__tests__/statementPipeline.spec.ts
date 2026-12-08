@@ -15,6 +15,7 @@ import { StatementIngestionService } from '../statement.service';
 import type { ExtractedDocument, StatementPreviewReady } from '../types';
 import dcbDoc from '../../banks/dcb/__fixtures__/extracted-document.json';
 import golden from '../../banks/dcb/__fixtures__/expected-transactions.json';
+import { DEFAULT_VALIDATOR_CONFIG } from '../validator/validateTransactions';
 
 const makeService = (existing: Set<string> = new Set()) => {
   const service = new StatementIngestionService(new Types.ObjectId());
@@ -88,6 +89,22 @@ describe('Task 9 — statement pipeline (DCB end-to-end)', () => {
 
     expect(preview.previewTransactions[0].duplicateStatus).toBe('duplicate');
     expect(preview.previewTransactions[1].duplicateStatus).toBe('unique');
+  });
+
+  it('returns the validation report without a preview when validation fails', async () => {
+    const service = makeService();
+    const result = await service.buildPreviewFromDocument(dcbDoc as ExtractedDocument, 14468, {
+      validator: { ...DEFAULT_VALIDATOR_CONFIG, maxPreviewTransactions: 1 },
+    });
+
+    expect(result.status).toBe('validation_failed');
+    expect(result).toHaveProperty('validationReport', {
+      classification: 'failed',
+      reconciliationAvailable: false,
+      reasons: ['statement_too_large_for_preview'],
+      perRow: {},
+    });
+    expect(result).not.toHaveProperty('previewTransactions');
   });
 
   it('returns unsupported_bank for a document that matches no registered bank', async () => {

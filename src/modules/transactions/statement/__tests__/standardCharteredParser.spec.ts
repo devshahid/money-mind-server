@@ -14,6 +14,8 @@ import {
 } from '../../banks/standard_chartered/parser';
 import type { ExtractedDocument } from '../types';
 import { runGoldenSuite, GoldenFixture } from './goldenHarness';
+import { normalizeRows } from '../normalizer/toCanonical';
+import { reconcile } from '../validator/reconciliation';
 import extractedDocument from '../../banks/standard_chartered/__fixtures__/extracted-document.json';
 import golden from '../../banks/standard_chartered/__fixtures__/expected-transactions.json';
 
@@ -45,5 +47,41 @@ describe('Standard Chartered — SC-specific', () => {
     // repeated primary date); they must be separate rows, not merged.
     const feb = rows.filter((r) => r.date === '01-Feb-2026' || r.date === '02-Feb-2026');
     expect(feb.length).toBeGreaterThan(1);
+  });
+
+  it('preserves negative running balances and reconciles across zero', () => {
+    const cell = (text: string, x: number) => ({ text, x, y: 0, width: 20, height: 10 });
+    const line = (date: string, amount: string, amountX: number, balance: string) => {
+      const cells = [
+        cell(date, 39),
+        cell('Example transaction', 119),
+        cell(amount, amountX),
+        cell(balance, 540),
+      ];
+      return { y: 0, text: cells.map((c) => c.text).join(' '), cells };
+    };
+    const document: ExtractedDocument = {
+      pages: [
+        {
+          pageNumber: 1,
+          lines: [
+            { y: 0, text: '01 Feb 2026 To 02 Jun 2026', cells: [] },
+            line('Feb 01', '10.00', 480, '100.00'),
+            line('Feb 02', '1,300.00', 480, '-1,200.00'),
+            line('Feb 03', '1,250.00', 410, '50.00'),
+          ],
+        },
+      ],
+      totalTextItems: 12,
+      isLikelyScanned: false,
+    };
+
+    const rows = parseStandardChartered(document);
+    expect(rows).toHaveLength(3);
+    expect(rows[1].balance).toBe('-1200.00');
+    const { transactions, invalidRows } = normalizeRows(rows);
+    expect(invalidRows).toHaveLength(0);
+    expect(transactions[1].runningBalance).toBe(-1200);
+    expect(reconcile(transactions)).toMatchObject({ available: true, severity: 'none' });
   });
 });

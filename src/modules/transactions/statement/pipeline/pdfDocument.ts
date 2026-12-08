@@ -16,6 +16,21 @@
 
 import path from 'path';
 
+import Module from 'module';
+
+interface ModuleLoader {
+  _load: (request: string, parent: unknown, isMain: boolean) => unknown;
+}
+
+const moduleLoader = Module as unknown as ModuleLoader;
+const originalLoad = moduleLoader._load;
+moduleLoader._load = function (request: string, parent: unknown, isMain: boolean): unknown {
+  if (request === 'canvas') {
+    return {};
+  }
+  return Reflect.apply(originalLoad, this, [request, parent, isMain]);
+};
+
 /**
  * pdfjs-dist v3 legacy CommonJS build (pure JS, Lambda-safe). The rendering-only
  * `canvas` optional dependency is intentionally NOT installed; pdf.js logs a
