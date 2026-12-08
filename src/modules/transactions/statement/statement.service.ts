@@ -7,14 +7,13 @@
  * (per-user Hash_Dedup makes retries safe). No session, no token, no state
  * machine (Requirement 2).
  *
- * Pipeline: intake/validate → extract → detect → parse → normalize → validate
+ * Pipeline: intake/extract → detect → parse → normalize → validate
  * → build preview. The password is held only for the duration of parse and is
  * never persisted, logged, or returned.
  */
 
 import { Types } from 'mongoose';
 import { validateAndInspectUpload, UploadedFile } from './pipeline/intake';
-import { extractDocument } from './pipeline/pdfExtractor';
 import { detectBank, BankDetectorConfig, DEFAULT_DETECTOR_CONFIG } from './detector/bankDetector';
 import { getBankParser } from '../banks/registry';
 import { normalizeRows } from './normalizer/toCanonical';
@@ -101,24 +100,13 @@ export class StatementIngestionService {
     password: string | undefined,
     options: ParseOptions = {}
   ): Promise<StatementParseResult> {
-    // 1. Intake: type/size/magic + encryption/password/scanned classification.
+    // 1. Validate and extract once, including password/scanned classification.
     const intake = await validateAndInspectUpload(file, password);
     if (!intake.ok) {
       return parseError(intake.status, intake.message);
     }
 
-    // 2. Generic extraction (bank-agnostic). Frees PDF bytes after building doc.
-    const extraction = await extractDocument(intake.bytes, password);
-    if (!extraction.ok) {
-      const status = extraction.outcome === 'malformed' ? 'extraction_failed' : 'extraction_failed';
-      return parseError(status, 'The PDF could not be read.');
-    }
-    const document = extraction.document;
-    if (document.isLikelyScanned) {
-      return parseError('unsupported_scanned', 'Scanned/image-only PDFs are not supported.');
-    }
-
-    return this.buildPreviewFromDocument(document, intake.info.sizeBytes, options);
+    return this.buildPreviewFromDocument(intake.document, intake.info.sizeBytes, options);
   }
 
   /**

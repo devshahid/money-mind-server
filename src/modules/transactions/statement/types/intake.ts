@@ -5,14 +5,14 @@
  * it validates and inspects an uploaded PDF and reports one of the shared
  * `StatementParseStatus` outcomes, WITHOUT any bank knowledge.
  *
- * On success (`ok`) it hands the validated in-memory bytes to the next stage
- * (Task 3+: bank detection / extraction). It never persists the bytes and never
- * carries the password.
+ * On success (`ok`) it hands the extracted document to bank detection. It never
+ * persists the bytes and never carries the password.
  *
  * Types only — no runtime logic here.
  */
 
 import type { StatementErrorCode } from './api.contract';
+import type { ExtractedDocument } from './extracted-document';
 
 /** Intake outcomes that map onto the frozen parse status/errorCode contract. */
 export type IntakeFailureStatus =
@@ -35,15 +35,13 @@ export interface IntakeFileInfo {
 
 /**
  * Successful intake: the file is a valid, readable (and decrypted, if it was
- * protected) text-based PDF. The validated bytes are passed to the next stage.
- *
- * SECURITY: `bytes` are in-memory only and are never persisted; the password is
- * NOT included here.
+ * protected) text-based PDF. The extracted document is passed to the next stage.
+ * Neither PDF bytes nor the password are included here.
  */
 export interface IntakeSuccess {
   ok: true;
-  /** Validated, in-memory PDF bytes for the next stage (Task 3+). */
-  bytes: Uint8Array;
+  /** Text extracted during inspection, so the PDF need not be opened again. */
+  document: ExtractedDocument;
   info: IntakeFileInfo;
 }
 

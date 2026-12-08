@@ -10,6 +10,9 @@
  */
 
 import { validateAndInspectUpload, UploadedFile, DEFAULT_MAX_SIZE_BYTES } from '../pipeline/intake';
+import express from 'express';
+import multer from 'multer';
+import serverless from 'serverless-http';
 import {
   makeTextPdf,
   makeScannedPdf,
@@ -65,11 +68,11 @@ describe('Task 2 — PDF intake & file validation', () => {
   });
 
   describe('valid PDF', () => {
-    it('accepts a valid unprotected text PDF and returns validated bytes', async () => {
+    it('accepts a valid unprotected text PDF and returns its extracted document', async () => {
       const result = await validateAndInspectUpload(asUpload(makeTextPdf()));
       expect(result.ok).toBe(true);
       if (result.ok) {
-        expect(result.bytes.byteLength).toBeGreaterThan(0);
+        expect(result.document.totalTextItems).toBeGreaterThan(0);
         expect(result.info.encrypted).toBe(false);
         expect(result.info.pageCount).toBe(1);
       }
@@ -163,14 +166,49 @@ describe('Task 2 — PDF intake & file validation', () => {
   });
 
   describe('safe handling of bytes', () => {
-    it('returns a copy of the bytes (not the caller Buffer instance)', async () => {
+    it('does not detach or mutate the uploaded bytes during extraction', async () => {
       const upload = asUpload(makeTextPdf());
+      const original = Buffer.from(upload.buffer);
       const result = await validateAndInspectUpload(upload);
       expect(result.ok).toBe(true);
-      if (result.ok) {
-        // A distinct Uint8Array view, not the original Buffer object.
-        expect(result.bytes).not.toBe(upload.buffer);
-      }
+      expect(upload.buffer).toEqual(original);
+    });
+
+    it('preserves encrypted PDF bytes in a base64-encoded API Gateway multipart event', async () => {
+      const pdf = makeEncryptedPdf();
+      const boundary = 'synthetic-boundary';
+      const body = Buffer.concat([
+        Buffer.from(
+          `--${boundary}\r\nContent-Disposition: form-data; name="file"; filename="statement.pdf"\r\nContent-Type: application/pdf\r\n\r\n`
+        ),
+        pdf,
+        Buffer.from(`\r\n--${boundary}--\r\n`),
+      ]);
+      const app = express();
+      app.post('/parse', multer().single('file'), async (req, res) => {
+        const result = await validateAndInspectUpload(
+          req.file ? { buffer: req.file.buffer, mimeType: req.file.mimetype } : undefined
+        );
+        res.json({
+          bytesMatch: req.file?.buffer.equals(pdf),
+          status: result.ok ? 'ok' : result.status,
+        });
+      });
+      const handler = serverless(app);
+      const response = (await handler(
+        {
+          httpMethod: 'POST',
+          path: '/parse',
+          headers: { 'Content-Type': `multipart/form-data; boundary=${boundary}` },
+          requestContext: { identity: { sourceIp: '127.0.0.1' } },
+          body: body.toString('base64'),
+          isBase64Encoded: true,
+        },
+        {}
+      )) as { statusCode: number; body: string };
+
+      expect(response.statusCode).toBe(200);
+      expect(JSON.parse(response.body)).toEqual({ bytesMatch: true, status: 'password_required' });
     });
   });
 });

@@ -16,6 +16,8 @@ import type { ExtractedDocument, StatementPreviewReady } from '../types';
 import dcbDoc from '../../banks/dcb/__fixtures__/extracted-document.json';
 import golden from '../../banks/dcb/__fixtures__/expected-transactions.json';
 import { DEFAULT_VALIDATOR_CONFIG } from '../validator/validateTransactions';
+import * as pdfDocument from '../pipeline/pdfDocument';
+import { makeEncryptedPdf, makeTextPdf, TEST_PDF_PASSWORD } from './pdfFixtures';
 
 const makeService = (existing: Set<string> = new Set()) => {
   const service = new StatementIngestionService(new Types.ObjectId());
@@ -27,6 +29,24 @@ const makeService = (existing: Set<string> = new Set()) => {
 };
 
 describe('Task 9 — statement pipeline (DCB end-to-end)', () => {
+  it.each([
+    ['unprotected', makeTextPdf, undefined],
+    ['password protected', makeEncryptedPdf, TEST_PDF_PASSWORD],
+  ])('opens a %s PDF only once per parse', async (_label, fixture, password) => {
+    const open = jest.spyOn(pdfDocument, 'openPdfDocument');
+    try {
+      const service = makeService();
+      const result = await service.parseStatement(
+        { buffer: fixture(), mimeType: 'application/pdf' },
+        password
+      );
+      expect(result.status).toBe('unsupported_bank');
+      expect(open).toHaveBeenCalledTimes(1);
+    } finally {
+      open.mockRestore();
+    }
+  });
+
   it('produces preview_ready with the correct bank, metadata, and row count', async () => {
     const service = makeService();
     const result = await service.buildPreviewFromDocument(dcbDoc as ExtractedDocument, 14468);

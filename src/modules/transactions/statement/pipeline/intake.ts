@@ -5,15 +5,15 @@
  *   1. file present
  *   2. size bound (reject oversized before processing)
  *   3. content type + %PDF- magic bytes (validate content, not the filename)
- * Then inspects the PDF to classify encryption / incorrect-password / malformed
- * / scanned. On success returns the validated in-memory bytes for Task 3+.
+ * Then extracts the PDF once to classify encryption / incorrect-password /
+ * malformed / scanned and returns its positioned text for the next stage.
  *
  * Never persists the bytes, never logs/persists the password, and never sends
  * anything to an external service.
  */
 
 import type { IntakeResult } from '../types/intake';
-import { inspectPdf } from './pdfInspector';
+import { extractDocument } from './pdfExtractor';
 
 /** Configurable intake limits (implementation-time configuration). */
 export interface IntakeConfig {
@@ -96,11 +96,30 @@ export async function validateAndInspectUpload(
     };
   }
 
-  // 4. Inspect the PDF (encryption / malformed / scanned). Bank-agnostic.
-  const bytes = new Uint8Array(file.buffer);
-  const inspection = await inspectPdf(bytes, password);
+  // 4. Extract and inspect the PDF in one pass.
+  const extraction = await extractDocument(file.buffer, password);
 
-  switch (inspection.outcome) {
+  if (extraction.ok) {
+    if (extraction.document.isLikelyScanned) {
+      return {
+        ok: false,
+        status: 'unsupported_scanned',
+        errorCode: 'UNSUPPORTED_SCANNED',
+        message: 'Scanned/image-only PDFs are not supported.',
+      };
+    }
+    return {
+      ok: true,
+      document: extraction.document,
+      info: {
+        sizeBytes,
+        pageCount: extraction.document.pages.length,
+        encrypted: extraction.encrypted,
+      },
+    };
+  }
+
+  switch (extraction.outcome) {
     case 'password_required':
       return {
         ok: false,
@@ -121,24 +140,6 @@ export async function validateAndInspectUpload(
         status: 'extraction_failed',
         errorCode: 'EXTRACTION_FAILED',
         message: 'The PDF could not be read. It may be corrupted or incomplete.',
-      };
-    case 'scanned':
-      return {
-        ok: false,
-        status: 'unsupported_scanned',
-        errorCode: 'UNSUPPORTED_SCANNED',
-        message: 'Scanned/image-only PDFs are not supported.',
-      };
-    case 'ok':
-    default:
-      return {
-        ok: true,
-        bytes,
-        info: {
-          sizeBytes,
-          pageCount: inspection.pageCount,
-          encrypted: inspection.encrypted,
-        },
       };
   }
 }

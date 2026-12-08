@@ -8,6 +8,9 @@ provider:
   region: ap-south-1
   runtime: nodejs20.x
   memorySize: 512
+  apiGateway:
+    binaryMediaTypes:
+      - multipart/form-data
   environment:
     NODE_ENV: 'prod'
     PORT: 8000

@@ -50,6 +50,7 @@ export type ExtractFailureOutcome = 'malformed' | 'password_required' | 'passwor
 export interface ExtractSuccess {
   ok: true;
   document: ExtractedDocument;
+  encrypted: boolean;
 }
 
 export interface ExtractFailure {
@@ -141,9 +142,8 @@ function buildLineText(cells: ExtractedTextCell[]): string {
  * Extract the generic positioned-document model from validated PDF bytes.
  *
  * On a scanned/image-only PDF this still succeeds but yields a document with
- * `isLikelyScanned = true` and `totalTextItems = 0` (consistent with the Task 1
- * contract); the caller decides how to treat it (Task 2 already rejects scanned
- * uploads before this stage would run).
+ * `isLikelyScanned = true` and `totalTextItems = 0`; the caller decides how to
+ * treat it.
  */
 export async function extractDocument(
   sourceBytes: Uint8Array,
@@ -193,7 +193,7 @@ export async function extractDocument(
       totalTextItems,
       isLikelyScanned: totalTextItems === 0,
     };
-    return { ok: true, document };
+    return { ok: true, document, encrypted: opened.encrypted };
   } catch {
     // A failure while reading pages → malformed (no statement content leaked).
     return { ok: false, outcome: 'malformed', encrypted: opened.encrypted };

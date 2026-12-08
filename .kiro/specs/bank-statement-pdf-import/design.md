@@ -160,8 +160,8 @@ This is exactly how the current Excel import behaves. No session, no token, no a
 
 - **Statement Controller** (`statement/statement.controller.ts`): auth, multipart parse, delegate, map outcomes to HTTP+errorCode; never leak password/bytes.
 - **Statement Ingestion Service** (`statement.service.ts`): run the parse pipeline; hold password in-memory only; build Preview_Transaction[]; return preview. For confirm: map Canonical_Transaction[] → `ITransactionPayload[]` and call `TransactionLogsService.uploadLogsFromFile`. Holds no state between calls.
-- **Intake** (`pipeline/intake.ts`): content-type + `%PDF-` magic + size checks → validated `Uint8Array`.
-- **PDF_Extractor** (`pipeline/pdfExtractor.ts`): `pdfjs-dist` legacy build; detect encryption; decrypt with optional password; pages→lines→cells; scanned flag; **fresh Uint8Array copy per open attempt** (pdf.js detaches buffers, confirmed in spike); `standardFontDataUrl`; `canvas` excluded. **Frees the PDF bytes as soon as the Extracted_Document is built** (Requirement 14.1). No bank logic.
+- **Intake** (`pipeline/intake.ts`): content-type + `%PDF-` magic + size checks, then extract once and classify password, malformed and scanned outcomes.
+- **PDF_Extractor** (`pipeline/pdfExtractor.ts`): `pdfjs-dist` legacy build; detect encryption; decrypt with optional password; pages→lines→cells; scanned flag; **fresh Uint8Array copy per open attempt** (pdf.js detaches buffers, confirmed in spike); `standardFontDataUrl`; `canvas` excluded. Releases PDF.js resources after extraction. No bank logic.
 - **Bank_Detector** (`detector/bankDetector.ts`): sole detector; score registry Bank_Definitions; return ranked `{bankId,confidence}`; thresholds are implementation-time config.
 - **Bank_Parser + Registry** (`banks/`): `banks/types.ts` (contract), `banks/registry.ts` (`bankId → {definition, parser}`), per-bank folders `banks/kotak|dcb|idfc_first|hdfc|standard_chartered|sbi/`. Each bank has a real definition + parser. Parser parses selected bank → `Raw_Transaction_Row[]`.
 - **Transaction_Normalizer** (`normalizer/toCanonical.ts`): `Raw_Transaction_Row[]` (+ Statement_Metadata) → `Canonical_Transaction[]`.
@@ -217,8 +217,9 @@ This is exactly how the current Excel import behaves. No session, no token, no a
 
 - Parsed-row payload is small: the largest analyzed statement (~842 IDFC rows) is ≈250 KB of compact JSON — well under the 10 MB body limit and far smaller than the uploaded PDF itself.
 - Stateless preview does **less** server work than a session approach: it avoids writing and re-reading a session document. The one "extra" cost is the rows round-tripping through the client on confirm (cheap bandwidth) instead of a token (which would require a DB read). Net server load is lower.
-- The real cost centers — in-memory PDF extraction (~150 ms for the largest sample) and receiving the uploaded PDF (a few MB) — are identical regardless of stateless vs stateful and are well within Lambda limits.
-- **Memory safety:** the extractor frees PDF bytes after building the Extracted_Document, and the preview size cap (Requirement 2.6) rejects pathologically large statements as `validation_failed` before building a huge response.
+- PDF extraction and upload costs depend on the document and deployment; monitor Lambda duration and memory in production. Intake and extraction share one extraction pass.
+- API Gateway must treat `multipart/form-data` as binary to preserve PDF bytes. The synchronous Lambda event has a 6 MB limit, including base64 expansion and event metadata, so deployed uploads can be rejected below the application's 10 MB file limit.
+- The preview size cap (Requirement 2.6) rejects oversized previews after extraction; it does not cap extraction memory.
 
 ## Sync-First; Async Future/Conditional
 
