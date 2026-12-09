@@ -12,6 +12,7 @@ import { pagination } from '../../utils/pagination';
 import { FilterQuery, PipelineStage, Types } from 'mongoose';
 import { v4 as uuidv4 } from 'uuid';
 import { createTransactionHash } from './utils/hashMap';
+import { normalizeBankName } from './banks/bank-name';
 class TransactionLogsService {
   private userId: Types.ObjectId;
   constructor(userId: Types.ObjectId) {
@@ -81,6 +82,7 @@ class TransactionLogsService {
     if (!bankName || typeof bankName !== 'string' || bankName.trim().length === 0) {
       throw new ClientError('Bank name is required and must be a non-empty string.');
     }
+    const canonicalBankName = normalizeBankName(bankName);
 
     const hashMappedLogs = logs.map((log) => ({
       ...log,
@@ -115,7 +117,7 @@ class TransactionLogsService {
             uploadKey,
             isCredit: log.withdrawlAmount?.toString().length > 0 ? false : true,
             isCash: log.isCash ?? false,
-            bankName: bankName,
+            bankName: canonicalBankName,
             hashMap: log.hashMap,
           };
         })

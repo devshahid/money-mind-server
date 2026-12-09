@@ -83,12 +83,15 @@ describe('TransactionLogsService (Unit Tests)', () => {
 
       (TransactionLogs.insertMany as jest.Mock).mockResolvedValue([{}, {}]);
 
-      const result = await service.uploadLogsFromFile(logs, 'HDFC Bank');
+      const result = await service.uploadLogsFromFile(logs, 'HDFC');
 
       expect(result.inserted).toBe(2);
       expect(result.skipped).toBe(0);
       expect(result.uploadKey).toBeTruthy();
       expect(TransactionLogs.insertMany).toHaveBeenCalledTimes(1);
+      expect(TransactionLogs.insertMany).toHaveBeenCalledWith(
+        expect.arrayContaining([expect.objectContaining({ bankName: 'HDFC Bank' })])
+      );
     });
 
     it('should skip duplicate logs and only insert unique ones', async () => {
