@@ -1,3 +1,9 @@
+## [4.2.2](https://github.com/devshahid/money-mind-server/compare/v4.2.1...v4.2.2) (2026-12-08)
+
+### Bug Fixes
+
+- **statement:** preserve and extract PDF uploads efficiently ([2c24782](https://github.com/devshahid/money-mind-server/commit/2c24782bc3b53b84ded52835b4258da76e41d54d))
+
 ## [4.2.1](https://github.com/devshahid/money-mind-server/compare/v4.2.0...v4.2.1) (2026-12-08)
 
 ### Bug Fixes
