@@ -1,3 +1,9 @@
+## [4.3.0](https://github.com/devshahid/money-mind-server/compare/v4.2.2...v4.3.0) (2026-12-09)
+
+### Features
+
+- unify bank selection and add select-all for statement previews ([11e9f35](https://github.com/devshahid/money-mind-server/commit/11e9f3531a88ef4efd5abd43f4cbe768c4fde466))
+
 ## [4.2.2](https://github.com/devshahid/money-mind-server/compare/v4.2.1...v4.2.2) (2026-12-08)
 
 ### Bug Fixes
